@@ -5,7 +5,7 @@
 **Active Milestone:** Milestone 1 — Scene 1 Prototype (*The Ashfall Observatory*)
 
 ## Department Status
-- **Google Antigravity (Creative Director):** Initialized shared repository structure, governance docs, and Milestone 1 task board. Ingested all 6 official reference images into `source/character_references/` and authored the visual `production_bible/characters/character_bible.md`. Unblocked: the screenplay is now in the repository, so `CRE-01` is `READY`.
+- **Google Antigravity (Creative Director):** Completed `CRE-01` (`screenplay_analysis.md`, `scene_breakdown.md`), `CRE-02` (`character_bible.md`, `location_bible.md`, `props_bible.md`, `visual_style_guide.md`, `voice_direction.md`, `continuity_rules.md`), and `M1-01` (`scene_01_shots.md`, `scene_01_prompts.md`). `TECH-07` (Scene 1 voice pipeline) is now unblocked for Claude Code; `M1-02` awaits `TECH-02`.
 - **Claude Code (Technical Director):** Onboarded. Hardware audit measured (`claude_code/reports/hardware_compatibility.md`). Model comparison is next; no models downloaded or tested yet.
 
 ## Active Blockers
