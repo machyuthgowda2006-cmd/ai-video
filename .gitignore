@@ -1,0 +1,30 @@
+# Secrets & environment
+.env
+.env.*
+*.key
+*.pem
+
+# Python / Node / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Large AI model weights (never commit to Git)
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+
+# Large rendered media outputs (tracked via manifest/QC, not raw Git blobs)
+video_generation/generated/*.mp4
+video_generation/generated/*.mov
+video_generation/rejected/*.mp4
+final_movie/*.mp4
+final_movie/*.mov
