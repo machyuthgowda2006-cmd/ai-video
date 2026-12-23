@@ -67,6 +67,9 @@ One run each, on a test pattern. Real footage will differ.
 5. **The project path contains spaces.** All scripts must quote paths.
 6. **Python 3.14 is the default.** AI packages often lag new Python releases, so the pipeline
    should pin its own uv environment. 3.12 is the proposed version, not yet tested.
+7. **Python cannot use the Windows certificate store here.** HTTPS through Python's standard library
+   fails on 3.11 to 3.14 with `ASN1 bad tag value met`, which points to an unreadable certificate in
+   the store. Using the `certifi` bundle worked on 3.12. Never fix this by turning verification off.
 
 ## Reference images
 

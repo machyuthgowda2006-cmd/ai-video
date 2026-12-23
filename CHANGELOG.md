@@ -12,3 +12,4 @@
 - **[Claude Code]** Copied the original screenplay, unmodified, to `source/movie_script/the_hollow_crown_of_ashenvale_30min_script.md` (`INIT-02b`); `CRE-01` moved to `READY`.
 - **[Claude Code]** Measured hardware, tools and a 3840x1606 24 fps encode test in `claude_code/reports/hardware_compatibility.md` (`TECH-01` part 1).
 - **[Claude Code]** Added tasks `TECH-03` to `TECH-08` to the task board.
+- **[Claude Code]** Wrote `claude_code/reports/model_comparison.md` from current sources; `TECH-01` moved to `REVIEW` pending the owner's model choice. No models downloaded.
