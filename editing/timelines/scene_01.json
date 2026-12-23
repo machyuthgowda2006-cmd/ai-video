@@ -1,0 +1,44 @@
+{
+  "name": "scene_01",
+  "width": 3840,
+  "height": 1606,
+  "fps": 24,
+  "mix": {
+    "target_lufs": -14,
+    "limiter_dbtp": -1.5,
+    "dialogue_lufs": -16,
+    "duck_db": -6,
+    "duck_ramp": 0.25
+  },
+  "shots": [
+    {"id": "S01-SH01", "seconds": 16, "note": "Crane into the observatory", "source": "video_generation/approved/S01-SH01.mp4"},
+    {"id": "S01-SH02", "seconds": 14, "note": "Gauntlet and map", "source": "video_generation/approved/S01-SH02.mp4"},
+    {"id": "S01-SH03", "seconds": 15, "note": "Kaelen voice-over", "source": "video_generation/approved/S01-SH03.mp4"},
+    {"id": "S01-SH04", "seconds": 13, "note": "Nyx-7 lands", "source": "video_generation/approved/S01-SH04.mp4"},
+    {"id": "S01-SH05", "seconds": 12, "note": "Kaelen speaks", "source": "video_generation/approved/S01-SH05.mp4"},
+    {"id": "S01-SH06", "seconds": 26, "note": "Nyx-7 carries Vaelith's message", "source": "video_generation/approved/S01-SH06.mp4"},
+    {"id": "S01-SH07", "seconds": 19, "note": "Ley-lines ignite", "source": "video_generation/approved/S01-SH07.mp4"},
+    {"id": "S01-SH08", "seconds": 15, "note": "Vanguard on the ridge", "source": "video_generation/approved/S01-SH08.mp4"},
+    {"id": "S01-SH09", "seconds": 8, "note": "Nyx-7 eye flash", "source": "video_generation/approved/S01-SH09.mp4"},
+    {"id": "S01-SH10", "seconds": 7, "note": "We leave now", "source": "video_generation/approved/S01-SH10.mp4"},
+    {"id": "S01-SH11", "seconds": 5, "note": "Title card", "source": "video_generation/approved/S01-SH11.mp4"}
+  ],
+  "audio": [
+    {"id": "S01-DLG-01", "bus": "dialogue", "start": 32, "end": 40, "source": "audio/dialogue/S01-DLG-01.wav", "text": "Every kingdom thinks the sky belongs to its kings. Until the sky closes."},
+    {"id": "S01-DLG-02", "bus": "dialogue", "start": 60, "end": 67, "source": "audio/dialogue/S01-DLG-02.wav", "text": "You're three days late, bird. And you smell like furnace ash."},
+    {"id": "S01-DLG-03", "bus": "dialogue", "start": 73, "end": 93, "source": "audio/dialogue/S01-DLG-03.wav", "text": "The Cinder King has crossed the Salt Ridge. If the meridian aligns before you reach the Glass Sanctum, the Reliquary wakes. Bring the gauntlet. Trust no shadow."},
+    {"id": "S01-DLG-04", "bus": "dialogue", "start": 140, "end": 143, "source": "audio/dialogue/S01-DLG-04.wav", "text": "We leave now."},
+    {"id": "S01-SFX-01", "bus": "sfx", "start": 0, "end": 16, "source": "audio/sound_effects/S01-SFX-01.wav"},
+    {"id": "S01-SFX-02", "bus": "sfx", "start": 16, "end": 30, "source": "audio/sound_effects/S01-SFX-02.wav"},
+    {"id": "S01-SFX-03", "bus": "sfx", "start": 30, "end": 45, "source": "audio/sound_effects/S01-SFX-03.wav"},
+    {"id": "S01-SFX-04", "bus": "sfx", "start": 45, "end": 58, "source": "audio/sound_effects/S01-SFX-04.wav"},
+    {"id": "S01-SFX-05", "bus": "sfx", "start": 96, "end": 115, "source": "audio/sound_effects/S01-SFX-05.wav"},
+    {"id": "S01-SFX-06", "bus": "sfx", "start": 115, "end": 130, "source": "audio/sound_effects/S01-SFX-06.wav"},
+    {"id": "S01-SFX-07", "bus": "sfx", "start": 130, "end": 138, "source": "audio/sound_effects/S01-SFX-07.wav"},
+    {"id": "S01-SFX-08", "bus": "sfx", "start": 138, "end": 145, "source": "audio/sound_effects/S01-SFX-08.wav"},
+    {"id": "S01-MUS-01", "bus": "music", "start": 0, "end": 45, "source": "audio/music/S01-MUS-01.wav"},
+    {"id": "S01-MUS-02", "bus": "music", "start": 45, "end": 115, "source": "audio/music/S01-MUS-02.wav"},
+    {"id": "S01-MUS-03", "bus": "music", "start": 115, "end": 145, "source": "audio/music/S01-MUS-03.wav"},
+    {"id": "S01-MUS-04", "bus": "music", "start": 145, "end": 150, "source": "audio/music/S01-MUS-04.wav"}
+  ]
+}

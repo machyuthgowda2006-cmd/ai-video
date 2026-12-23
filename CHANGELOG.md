@@ -13,3 +13,5 @@
 - **[Claude Code]** Measured hardware, tools and a 3840x1606 24 fps encode test in `claude_code/reports/hardware_compatibility.md` (`TECH-01` part 1).
 - **[Claude Code]** Added tasks `TECH-03` to `TECH-08` to the task board.
 - **[Claude Code]** Wrote `claude_code/reports/model_comparison.md` from current sources; `TECH-01` moved to `REVIEW` pending the owner's model choice. No models downloaded.
+- **[Claude Code]** Built and tested the FFmpeg assembler (`TECH-05`) and technical QC (`TECH-06`); 19 tests pass. Added `editing/timelines/scene_01.json` and rendered a silent Scene 1 animatic of labelled slates.
+- **[Claude Code]** Wrote the technical architecture, MCP registry and installation guide (`TECH-02`, in `REVIEW` until the first install is confirmed).

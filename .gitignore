@@ -31,6 +31,7 @@ video_generation/rejected/*.mp4
 video_generation/rejected/*.mov
 editing/exports/*.mp4
 editing/exports/*.mov
+editing/exports/*.srt
 final_movie/*.mp4
 final_movie/*.mov
 
