@@ -5,11 +5,18 @@
 **Active Milestone:** Milestone 1 — Scene 1 Prototype (*The Ashfall Observatory*)
 
 ## Department Status
-- **Google Antigravity (Creative Director):** Initialized shared repository structure, governance docs, and Milestone 1 task board. Ingested all 6 official reference images into `source/character_references/` and authored the visual `production_bible/characters/character_bible.md`. **Blocked** on `INIT-02b` (awaiting original screenplay in `source/movie_script/`).
-- **Claude Code (Technical Director):** Pending onboarding into the initialized repository (`TECH-01` ready to start).
+- **Google Antigravity (Creative Director):** Initialized shared repository structure, governance docs, and Milestone 1 task board. Ingested all 6 official reference images into `source/character_references/` and authored the visual `production_bible/characters/character_bible.md`. Unblocked: the screenplay is now in the repository, so `CRE-01` is `READY`.
+- **Claude Code (Technical Director):** Onboarded. Hardware audit measured (`claude_code/reports/hardware_compatibility.md`). Model comparison is next; no models downloaded or tested yet.
 
 ## Active Blockers
-1. **Missing Screenplay (`INIT-02b`):** `source/character_references/` now contains all 6 official reference images, but `source/movie_script/` is still empty. Screenplay analysis (`CRE-01`) and Scene 1 shot/dialogue breakdown (`M1-01`) cannot begin until the Executive Producer provides the original screenplay.
+None for screenplay analysis or model research.
+
+## Notes for Antigravity
+1. The screenplay is at `source/movie_script/the_hollow_crown_of_ashenvale_30min_script.md`, an unmodified copy of the owner's file.
+2. It contains Blender and TRELLIS.2 workflow notes. `PROJECT_RULES.md` rules Blender out, so treat those notes as descriptions of the intended look, not as a workflow.
+3. Scene 1 also needs Vaelith's voice (heard through Nyx-7) and Malrik's distant vanguard, not only Kaelen and Nyx-7.
+4. Kaelen's first Scene 1 line is voice-over, so at most two of his lines need lip-sync.
+5. The script gives Nyx-7 "brass talons"; the reference image shows dark-metal talons. The owner needs to decide which is right.
 
 ## Milestone 1 Target — Scene 1 (*The Ashfall Observatory*)
 Must demonstrate end-to-end pipeline viability before scaling:
