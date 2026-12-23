@@ -22,9 +22,29 @@ Thumbs.db
 *.onnx
 *.gguf
 
-# Large rendered media outputs (tracked via manifest/QC, not raw Git blobs)
+# Large rendered media outputs (tracked via manifest/QC, not raw Git blobs; Git LFS deferred)
 video_generation/generated/*.mp4
 video_generation/generated/*.mov
+video_generation/approved/*.mp4
+video_generation/approved/*.mov
 video_generation/rejected/*.mp4
+video_generation/rejected/*.mov
+editing/exports/*.mp4
+editing/exports/*.mov
 final_movie/*.mp4
 final_movie/*.mov
+
+# Rendered audio assets (keep .md/.json/.txt manifests tracked)
+audio/dialogue/*.wav
+audio/dialogue/*.mp3
+audio/dialogue/*.flac
+audio/voice_profiles/*.wav
+audio/voice_profiles/*.mp3
+audio/music/*.wav
+audio/music/*.mp3
+audio/music/*.flac
+audio/sound_effects/*.wav
+audio/sound_effects/*.mp3
+audio/final_mix/*.wav
+audio/final_mix/*.mp3
+audio/final_mix/*.flac

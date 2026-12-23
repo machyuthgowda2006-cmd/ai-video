@@ -8,6 +8,7 @@
 - **[Antigravity]** Ingested all 6 official reference images into `source/character_references/` (`INIT-02a`) and created visual authority entries in `production_bible/characters/character_bible.md` (`CRE-02` partial).
 - **[Antigravity]** Authored `production_bible/visual_style/visual_style_guide.md`, `production_bible/props/props_bible.md`, and `production_bible/continuity/continuity_rules.md` (`CRE-02` partial).
 - **[Antigravity]** Completed `CRE-01` (`screenplay_analysis.md`, `scene_breakdown.md`), `CRE-02` (`location_bible.md`, `voice_direction.md`), and `M1-01` (`scene_01_shots.md`, `scene_01_prompts.md`). Unblocked `TECH-07` for Claude Code.
+- **[Antigravity]** Completed `TECH-08` (extended `.gitignore` for audio/approved/exports; deferred Git LFS) and added `audio/dialogue/scene_01_audio_cue_sheet.md` and `preproduction/production_schedule/production_schedule.md`.
 - **[Claude Code]** Copied the original screenplay, unmodified, to `source/movie_script/the_hollow_crown_of_ashenvale_30min_script.md` (`INIT-02b`); `CRE-01` moved to `READY`.
 - **[Claude Code]** Measured hardware, tools and a 3840x1606 24 fps encode test in `claude_code/reports/hardware_compatibility.md` (`TECH-01` part 1).
 - **[Claude Code]** Added tasks `TECH-03` to `TECH-08` to the task board.
