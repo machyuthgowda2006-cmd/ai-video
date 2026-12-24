@@ -27,7 +27,7 @@ Antigravity: shot list + prompts + approved references
 
 | Stage | Tool | Status |
 | :--- | :--- | :--- |
-| 1. Keyframes | FLUX.2 klein 4B in ComfyUI | Planned |
+| 1. Keyframes | FLUX.2 klein 4B in ComfyUI | Tested on one shot |
 | 2. Image to video | Wan 2.2 TI2V-5B in ComfyUI, `claude_code/scripts/video_benchmark.py` | Script written, not yet run |
 | 3. Lip-sync | MuseTalk 1.5 | Planned |
 | 4. Upscale | SeedVR2 3B | Planned |

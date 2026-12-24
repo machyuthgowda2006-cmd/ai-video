@@ -23,6 +23,7 @@ None for screenplay analysis or model research.
 9. Name approved files by ID, for example `video_generation/approved/S01-SH05.mp4` and `audio/dialogue/S01-DLG-02.wav`; the assembler finds them by that name.
 10. In the first test, Kaelen's face changed when he turned his head far. Please keep face movement small within a shot, and plan a separate still for each new head angle.
 11. With his head nearly still, Kaelen's face held for 5 seconds, but his eyes went from blue-grey to brown after a blink. The character bible gives no eye colour for him; the reference image shows blue-grey. Please add it to the bible and to his prompts.
+12. FLUX.2 klein 4B now makes stills locally. Kaelen only stays on model when the prompt names his hair colour and texture, both braids, the pauldrons and the diagonal chest strap. See `claude_code/reports/still_benchmark.md` before writing more character prompts.
 
 ## Milestone 1 Target — Scene 1 (*The Ashfall Observatory*)
 Must demonstrate end-to-end pipeline viability before scaling:
