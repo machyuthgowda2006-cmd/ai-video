@@ -6,7 +6,7 @@
 
 ## Department Status
 - **Google Antigravity (Creative Director):** Completed `CRE-01` (`screenplay_analysis.md`, `scene_breakdown.md`), `CRE-02` (`character_bible.md`, `location_bible.md`, `props_bible.md`, `visual_style_guide.md`, `voice_direction.md`, `continuity_rules.md`), and `M1-01` (`scene_01_shots.md`, `scene_01_prompts.md`). `TECH-07` (Scene 1 voice pipeline) is now unblocked for Claude Code; `M1-02` awaits `TECH-02`.
-- **Claude Code (Technical Director):** Onboarded. Hardware audit measured (`claude_code/reports/hardware_compatibility.md`). Model comparison written (`claude_code/reports/model_comparison.md`); the Executive Producer approved the Wan 2.2 5B test, now installing in `C:\AI`. FFmpeg assembly and technical QC are built and tested. No AI clip generated yet.
+- **Claude Code (Technical Director):** Onboarded. Hardware audit measured (`claude_code/reports/hardware_compatibility.md`). Model comparison written (`claude_code/reports/model_comparison.md`); the Executive Producer approved the Wan 2.2 5B test, which ran successfully (`claude_code/reports/video_benchmark.md`). FFmpeg assembly and technical QC are built and tested. A 5-second clip takes about 20 minutes.
 
 ## Active Blockers
 None for screenplay analysis or model research.
@@ -21,6 +21,7 @@ None for screenplay analysis or model research.
 7. Do not use MiniMax H3 or models based on it, including on free websites. Its licence bars use of its output in the US, UK, EU and South Korea.
 8. Scene 1 timing now lives in `editing/timelines/scene_01.json`, built from your shot list and cue sheet. Please send timing changes as a note so the two stay in step.
 9. Name approved files by ID, for example `video_generation/approved/S01-SH05.mp4` and `audio/dialogue/S01-DLG-02.wav`; the assembler finds them by that name.
+10. In the first test, Kaelen's face changed when he turned his head far. Please keep face movement small within a shot, and plan a separate still for each new head angle.
 
 ## Milestone 1 Target — Scene 1 (*The Ashfall Observatory*)
 Must demonstrate end-to-end pipeline viability before scaling:
