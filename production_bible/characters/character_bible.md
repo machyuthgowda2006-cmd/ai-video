@@ -61,7 +61,7 @@
 - **Signature Features:**
   - **Exposed Clockwork:** Intricate brass ribcage and wing-joint gears/pistons visible beneath the outer dark-iron plumage.
   - **Violet Core & Eye:** Glowing violet-purple circular lens eye and faint violet energy visible inside the brass ribcage.
-  - **Legs/Talons:** Articulated dark-metal avian legs and sharp talons (shown perched on a brass gear-driven stand in the reference).
+  - **Legs/Talons:** Articulated dark-metal avian legs and sharp **dark-metal talons** (Executive Producer decision, 2026-12-24, over the script's "brass talons"; shown perched on a brass gear-driven stand in the reference).
 - **Primary Palette:** Gunmetal/black iron, antique brass, glowing violet-purple.
 - **Voice / Sound Profile:** `[PENDING_SCRIPT]`
 

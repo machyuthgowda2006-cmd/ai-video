@@ -37,7 +37,7 @@ first version, which had one prompt per shot (still in Git history).
 
 > The mechanical raven from image 1 and image 2, exactly as shown: layered black-iron metal feathers, a curved dark gunmetal beak, a round glowing violet lens eye in a brass ring, an exposed brass ribcage full of gears with faint violet light inside, brass wing joints, and dark-metal legs and talons. It is the size of a real raven.
 
-Talons follow the reference image until the Executive Producer decides between dark metal and the script's brass.
+Talons are dark metal: Executive Producer decision, 2026-12-24.
 
 ### SET (reference: an approved observatory still, for angles with nobody in frame)
 

@@ -3,7 +3,7 @@
 **Scene Timecode:** `00:00 – 02:30` (`150s` total / `3,600` frames at `24 FPS`)  
 **Target Output:** `3840 × 1606` (`2.39:1` Cinemascope, `24 FPS`)  
 **Reference Assets:** `01_kaelen_voss.jpg`, `05_nyx7_clockwork_raven.jpg`  
-**Note:** Per `PROJECT_RULES.md`, `05_nyx7_clockwork_raven.jpg` (dark-metal talons) is used as visual authority pending Executive Producer ruling on the script's *"brass talons"* line.
+**Note:** Per `PROJECT_RULES.md`, `05_nyx7_clockwork_raven.jpg` (dark-metal talons) is the visual authority. The Executive Producer chose dark metal on 2026-12-24 over the script's *"brass talons"* line.
 
 ---
 

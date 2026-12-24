@@ -24,3 +24,4 @@
 ## 2026-12-24
 - **[Creative chat]** Added Kaelen's blue-grey eyes, face scratches and bare right hand to the bible and continuity rules.
 - **[Creative chat]** Split Scene 1 into 35 angles that add up to 2:30, and rewrote the prompts per angle with the benchmark lessons. Awaiting approval.
+- **[Executive Producer]** Approved the Scene 1 angle plan. Decided that Nyx-7's talons are dark metal.

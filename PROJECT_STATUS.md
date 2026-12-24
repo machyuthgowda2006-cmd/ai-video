@@ -16,7 +16,7 @@
 | Whole film | about 360 clips | 0 | 0 | 0:00 of 30:00 |
 
 ## Waiting for the Executive Producer
-- Nyx-7's talons: dark metal (reference image) or brass (script).
+Nothing right now.
 
 ## Active Blockers
 None.
@@ -26,7 +26,7 @@ None.
 2. It contains Blender and TRELLIS.2 workflow notes. `PROJECT_RULES.md` rules Blender out, so treat those notes as descriptions of the intended look, not as a workflow.
 3. Scene 1 also needs Vaelith's voice (heard through Nyx-7) and Malrik's distant vanguard, not only Kaelen and Nyx-7.
 4. Kaelen's first Scene 1 line is voice-over, so at most two of his lines need lip-sync.
-5. The script gives Nyx-7 "brass talons"; the reference image shows dark-metal talons. The owner needs to decide which is right.
+5. The script gives Nyx-7 "brass talons"; the reference image shows dark-metal talons. **Executive Producer decision, 2026-12-24: dark metal, as in the reference image.**
 6. Scene 1 shots run 7 to 26 seconds, but the plan assumes about 5 seconds per generated clip: at least 33 clips. Please consider cutting long shots into shorter angles.
 7. Do not use MiniMax H3 or models based on it, including on free websites. Its licence bars use of its output in the US, UK, EU and South Korea.
 8. Scene 1 timing now lives in `editing/timelines/scene_01.json`, built from your shot list and cue sheet. Please send timing changes as a note so the two stay in step.
