@@ -27,3 +27,5 @@
 - **[Executive Producer]** Approved the Scene 1 angle plan. Decided that Nyx-7's talons are dark metal.
 - **[Creative chat]** Rejected the `S01-SH05` test clip (white streak on the forehead). Made test stills of Kaelen, Nyx-7, the gauntlet and the observatory, and found that stills must be generated at 1280x544.
 - **[Creative chat]** Made the Scene 1 storyboard: 35 stills picked, faults and lessons recorded in `quality_control/visual/scene_01_review.md`. Awaiting approval.
+- **[Executive Producer]** Approved the Scene 1 storyboard, then sent a new director's brief that asks for an anime look.
+- **[Creative chat]** Wrote `preproduction/directors_report.md`. Prepared new prompts for SH01-B and SH04-D. Animation waits for the look decision.

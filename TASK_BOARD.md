@@ -23,4 +23,4 @@
 | `S1-01` | Split Scene 1 into 5-second angles, with prompts for each | Creative chat | P1 | `APPROVED` | `scene_01_shots.md`, benchmarks | `preproduction/shot_lists/scene_01_angles.md`, `video_generation/prompts/scene_01_prompts.md` | `M1-01` | Adds up to 2:30; owner approval |
 | `S1-02` | Review the `S01-SH05` test clip | Creative chat | P1 | `COMPLETED` | `C:\AI\benchmarks\S01-SH05_test_clip.mp4` | Verdict in `PROJECT_STATUS.md` | - | Frames, face and eyes checked |
 | `S1-03` | Test stills: Nyx-7, gauntlet and map, empty observatory | Creative chat | P1 | `COMPLETED` | `S1-01` prompts | `C:\AI\stills` | `S1-02` (graphics card) | Side by side with references |
-| `S1-04` | All Scene 1 stills as a storyboard | Creative chat | P1 | `REVIEW` | `S1-01` prompts | `C:\AI\stills\storyboard` | `S1-01`, `S1-03` | Owner approval |
+| `S1-04` | All Scene 1 stills as a storyboard | Creative chat | P1 | `APPROVED` | `S1-01` prompts | `C:\AI\stills\storyboard` | `S1-01`, `S1-03` | Owner approval |
