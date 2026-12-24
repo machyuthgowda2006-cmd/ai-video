@@ -17,6 +17,22 @@ Checked with `qc.py` (all passed) and at 8 frames per second for the first 3 s, 
 
 The technical chat reached the same verdict independently (`claude_code/reports/video_benchmark.md`).
 
+## Clip: `clips/S01-SH05-B_t1.mp4`: passed
+
+Face, scratches, beard, braid, costume and set hold for all 5 s. The mirrored strips never enter the crop. The lips
+barely move, so it needs lip-sync. The picture gets slightly sharper and higher in contrast towards the end.
+
+## Clip: `clips/S01-SH06-A_t1.mp4`: rejected
+
+| Point | Verdict |
+| :--- | :--- |
+| Body, brass ribs, metal legs, folded wings, set | **Pass** for all 4.4 s |
+| Head in the picture | **Fail** from about 0.7 to 1.8 s. The top of the head and the beak leave the frame |
+| Movement | **Fail.** The head turns right round instead of tilting |
+| Design | **Fail** after the turn. The eye is no longer a glowing lens, and the beak grows bristles |
+
+**Lesson:** a mechanical head may move only a little within a clip, like Kaelen's. Use a new still for a new angle.
+
 ## Test stills, 2026-12-24
 
 | Subject | Pick | Matches | Still wrong |
@@ -34,7 +50,7 @@ SH05-B wide seed 3 (modern windows). SH06-A `v2` seed 1 (real bird legs).
 1. **Generate stills at 1280x544, not 1280x704.** At 704, all 11 character stills checked were cut or touched by
    the widescreen crop, even with "empty space above the head" in the prompt. At 544, all 8 kept the whole head.
 2. Before animating, add an 80-pixel mirrored band above and below to reach 1280x704. The final crop removes 84.
-   The padding makes the right size. **Not tested yet in a clip.**
+   The padding makes the right size. Tested in SH05-B: it never shows.
 3. Give the chosen observatory still as an extra reference. The background then matches the set.
 4. "Skylight" gives modern windows. Write "moonlight".
 5. Name mechanical joints for Nyx-7, or its legs become real bird legs.

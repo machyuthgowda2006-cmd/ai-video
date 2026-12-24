@@ -10,3 +10,5 @@
 | 2026-12-24 | Three film clips use the card before the Blender render | EP | One hour only. Later sharing is undecided |
 | 2026-12-24 | Scene 1 sounds are synthesised, not downloaded | CD | Free, no licence questions, easy to change |
 | 2026-12-24 | `TASK_TRACKER.md` holds the live tasks; `TASK_BOARD.md` keeps the history | CD | Avoids two lists that disagree |
+| 2026-12-24 | The film gets surround sound with height | EP | Asked for Dolby Atmos |
+| 2026-12-24 | Mix in 7.1.4 inside the assembler; buy nothing for now | CD, TD | The mix is free. Only the official Atmos file needs paid tools, and that can wait |

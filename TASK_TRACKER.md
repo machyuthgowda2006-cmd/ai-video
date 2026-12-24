@@ -24,6 +24,7 @@ The live list of everything left to finish the film. `TASK_BOARD.md` keeps the h
 | `F1-11` | Join, review and score Scene 1 | P1 | all above | CD | `[!]` | Ten categories out of 10 | `qc.py` at 150 s; EP approval | - |
 | `F1-12` | Partial eclipse in SH01-A and SH01-B | P1 | - | EP | `[?]` | Version 8 of both stills: about a third covered. The approved ones show totality, which the script saves for later | Compared with the script; EP approval | New stills ready |
 | `F1-13` | Kaelen's back in SH09-B | P1 | Card time | CD | `[ ]` | Strap, satchel and braid missing; brass on both arms. Use the mirrored reference | By eye; EP approval | - |
+| `F1-14` | Surround mix with height (Dolby Atmos layout) | P2 | `F1-05` | TD | `[~]` | Built into the assembler: `surround.py`. The creative chat's test mix is in `C:\AI\mixes` | Tests; loudness; where each sound comes from; EP listens | Test mix measured; not approved by ear. No voices yet |
 
 ## Scenes 2 to 12
 
@@ -42,4 +43,5 @@ Every scene repeats the Scene 1 steps: angle plan, stills, clips, voices, lip-sy
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `FF-01` | Song | P3 | Download approval | EP, CD | `[?]` | The script has no song. ACE-Step 1.5 is free (MIT), about 10 GB | EP listens; no words over dialogue | - |
 | `FF-02` | Join the 12 scenes | P1 | all scenes | CD, TD | `[ ]` | 30:00, 3840x1606, 24 fps, -14 LUFS | `qc.py` at 1800 s; watched in full | - |
+| `FF-04` | Official Dolby Atmos file | P3 | `FF-02` | EP | `[?]` | Needs Dolby's licensed encoder, a paid editor (DaVinci Resolve Studio) or a paid service. No free route found | Plays as Atmos on an Atmos device | Decide when the film is finished |
 | `FF-03` | Push to GitHub | P3 | EP approval | EP | `[?]` | The repository is public | EP says yes | Nothing pushed |

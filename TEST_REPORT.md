@@ -11,3 +11,6 @@ Only tests that were really run. "By eye" means still frames were inspected.
 | 2026-12-24 | Scene 1 mix without voices | Loudness and true peak | -14.1 LUFS, -1.5 dBTP |
 | 2026-12-24 | Scene 1 mix without voices | Listening | **Not done.** Claude cannot hear it |
 | 2026-12-24 | Continuity list | 33 quotes against the script | Pass |
+| 2026-12-24 | `S01-SH06-A_t1.mp4` | `qc.py` (size, rate, 105 frames, not black or frozen) | Pass |
+| 2026-12-24 | `S01-SH06-A_t1.mp4` | By eye | **Rejected.** Body, ribs, legs and wings hold; the head fails (`B-11`) |
+| 2026-12-24 | Timeline with 35 angles | 13 assembler tests | Pass |

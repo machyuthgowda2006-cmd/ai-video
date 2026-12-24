@@ -35,3 +35,5 @@
 - **[Creative chat]** Made a first version of all 12 Scene 1 sound and music cues with `audio/scene_01_synth.py`. Levels measured; nobody has approved it by ear yet.
 - **[Creative chat]** Added the tracker files the Executive Producer asked for, and a draft Scene 2 angle plan.
 - **[Creative chat]** The technical chat spotted two faults in approved stills. Repainted the sun in SH01-A and SH01-B as a partial eclipse (awaiting approval); SH09-B still has to be redone.
+- **[Creative chat]** Rejected the first Nyx-7 clip (the head fails) and wrote a gentler movement prompt.
+- **[Creative chat]** At the Executive Producer's request for Dolby Atmos, made a test surround mix of Scene 1 with 5.1 and headphone versions. The technical chat's `surround.py` will be the film's version. Neither is an official Dolby Atmos file.
