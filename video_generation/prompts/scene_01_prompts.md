@@ -8,9 +8,11 @@ first version, which had one prompt per shot (still in Git history).
 1. Name every identity detail. A vague prompt gave Kaelen black slicked hair and no chest strap.
 2. Say "blue-grey eyes" in the still **and** the clip prompt. No blinks in close-ups.
 3. Heads stay almost still. A new head angle needs a new still.
-4. The final film cuts 84 pixels from the top and bottom of a 1280x704 frame. Ask for empty space above the head.
+4. Generate stills at 1280x544, the film's own shape, so heads are not cut off. Then add 80-pixel mirrored bands above and below to make the 1280x704 clip input. The final crop removes them.
 5. One movement per clip.
-6. Kaelen's right hand is bare. Only the left wears the gauntlet.
+6. Kaelen's right hand is bare. Only the left wears the gauntlet. Check this in every still.
+7. Add the set still `S01-SH01-D_2.png` as the last reference when the observatory is visible.
+8. Do not mention hair moving. A loose strand became a white streak in the first clip.
 
 ## How a prompt is built
 
@@ -19,7 +21,7 @@ first version, which had one prompt per shot (still in Git history).
 
 ### LOOK
 
-> Photorealistic live-action dark fantasy film still, anamorphic lens, natural skin and worn materials. Cold steel-blue skylight from above right, warm amber candlelight from low left, deep charcoal shadows, fine gray ash falling through the air. Nothing important touches the top or bottom edge of the frame.
+> Photorealistic live-action dark fantasy film still, anamorphic lens, natural skin and worn materials. Cold steel-blue moonlight from above right, warm amber candlelight from low left, deep charcoal shadows, fine gray ash falling through the air. Nothing important touches the top or bottom edge of the frame.
 
 ### HOLD
 
@@ -62,9 +64,9 @@ Talons are dark metal: Executive Producer decision, 2026-12-24.
 | SH04-C | NYX-7 | Macro of the violet lens eye and the metal feathers around it | The iris inside the lens opens wider and glows brighter |
 | SH04-D | NYX-7 | Low close detail of the talons on basalt, gripping a small black wax cylinder stamped with a cracked crown | The talons tighten slightly. The cylinder turns a little |
 | SH05-A | KAELEN | Detail at waist height, 50mm, head out of frame. His hand hovers near his leather belt and its small brass tubes | The hand hangs still, ready. The fingers flex slightly |
-| SH05-B | KAELEN | Close-up of head and shoulders, 85mm, facing the camera, head tilted slightly down, eyes lowered, guarded and dry. His face fills the middle half of the frame height, with wide empty space above his hair | He speaks quietly without looking up. His head stays still, his eyes stay lowered |
+| SH05-B | KAELEN | Medium close-up from the waist up, 50mm, the camera set well back. His whole head sits in the middle of the picture with a tall band of empty dark wall above it. He faces the camera, head tilted slightly down, eyes lowered, guarded and dry. Only short wisps of hair at his temples, none across his forehead. Behind him, softly blurred, is the round stone hall from image 3 with its low square windows | He speaks quietly without looking up. His head stays still, his eyes stay lowered |
 | SH05-C | KAELEN | Close-up of head and shoulders, 85mm, three-quarter side view, eyes lowered to the table, wide empty space above his hair | He speaks quietly without looking up. His head stays still, his eyes stay lowered |
-| SH06-A | NYX-7 | Medium close-up, 50mm, head and chest, facing left, wings folded | It tilts its head 45 degrees in one sharp move, then is still |
+| SH06-A | NYX-7 | Medium shot, 50mm, the whole raven standing on a stone table, facing left, both wings folded against its body with their brass gears and pistons still showing. Its legs are clearly mechanical, with jointed dark-metal rods, round brass knee joints and jointed metal toes. Empty space above its head, ruined stone wall softly blurred behind | It tilts its head 45 degrees in one sharp move, then is still |
 | SH06-B | NYX-7 | Extreme close-up of the brass ribcage, a small round speaker grille behind the ribs, violet light inside | Violet light flickers like speech. Small gears turn |
 | SH06-C | KAELEN | Close-up, 85mm, three-quarter view, listening, jaw tight, blue-grey eyes looking off to the right, wide empty space above his hair | He listens without moving. Only his breath shows |
 | SH06-D | NYX-7 | Macro of the violet eye in profile, ash falling in front | The violet glow pulses. Ash drifts past |
