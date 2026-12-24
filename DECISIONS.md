@@ -14,3 +14,4 @@
 | 2026-12-24 | Mix in 7.1.4 inside the assembler; buy nothing for now | CD, TD | The mix is free. Only the official Atmos file needs paid tools, and that can wait |
 | 2026-12-25 | Scene 1 opens on a partial eclipse, about a third covered | EP | The script saves the full eclipse for later |
 | 2026-12-25 | Scene 1 clips use the graphics card first, the long Blender render after them | EP | The clips need about 10 hours, the render about 37 |
+| 2026-12-25 | The Blender shot fixes finish before the Scene 1 clips start | EP, as reported by the Blender chat | Several fixes were already under way. The long render still comes after the clips (proposed, not confirmed) |
