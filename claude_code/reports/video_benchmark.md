@@ -81,3 +81,27 @@ shift 8, seed 20261223, tiled decoding. The start image was a crop of `01_kaelen
 > camera, realistic skin and leather texture, natural movement.
 
 Clips and full records are in `C:\AI\benchmarks` on the project PC.
+
+## Third run: S01-SH05 in the observatory
+
+Started from the FLUX still `S01-SH05_v2_2.png`, 1280x704, 121 frames, 20 steps, seed 20261223. It passed the QC checks.
+Judged from 13 frames. **Not good enough to approve:** a white streak appears on his forehead at about 2.5 s and stays.
+
+| Point | Verdict |
+| :--- | :--- |
+| Likeness, beard, visible braid | **Pass.** Recognisably Kaelen throughout |
+| Costume, candle, set | **Pass.** Stable |
+| Forehead | **Fail.** A strand of hair turns into a bright white streak from about 2.5 s |
+| Falling ash | **Fail.** Clear in the still, almost gone after the first second |
+| Movement | **Partial.** Mouth stays closed, but his head sinks steadily instead of staying still |
+| Detail | **Partial.** Skin and hair get softer towards the end |
+| Eye colour | Not judged; his eyes stay lowered |
+
+**Time:** 39 min, against 20 min for the earlier runs. Blender was opened partway through and held 2.3 GB of video
+memory. The GPU peaked at 7.9 GB, free RAM fell to 0.2 GB and committed memory reached 54.1 GB. Keep other 3D programs
+closed while generating.
+
+**For the next take:** choose a still with no loose hair across the forehead, try another seed, and add the ash
+afterwards in FFmpeg instead of relying on the model. None of these is tested yet.
+
+> Cinematic close-up of a rugged man with blue-grey eyes in a navy-blue leather coat with brown leather shoulder armour, inside a ruined stone observatory at night. His head stays almost still, tilted slightly down, eyes lowered toward the table the whole time. He breathes slowly, his chest and shoulders rising gently, and his brow tightens a little. His mouth stays closed. Candlelight flickers softly on his face, fine gray ash drifts down through cold blue light, a few loose strands of hair stir. Locked-off camera, shallow depth of field, realistic skin and leather texture, subtle natural movement.
