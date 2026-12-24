@@ -63,7 +63,7 @@ SH01-B and SH04-D were redone after approval, as announced: the dome is broken a
 Pages: `stills/storyboard/storyboard_page_1.png` to `_3.png`. Stills: `stills/board/S01-<ANGLE>_<version>.png`, all
 1280x544. The `.json` beside each still holds the prompt it was made with; that can be older than the prompts file.
 
-> SH01-A v5, SH01-B v6, SH01-C v1, SH01-D v9, SH02-A v1, SH02-B v3, SH02-C v4
+> SH01-A v8, SH01-B v8, SH01-C v1, SH01-D v9, SH02-A v1, SH02-B v3, SH02-C v4
 > SH03-A v7, SH03-B v3, SH03-C v7, SH04-A v3, SH04-B v7, SH04-C v4, SH04-D v6
 > SH05-A v5, SH05-B v1, SH05-C v7, SH06-A v5, SH06-B v5, SH06-C v1, SH06-D v5
 > SH06-E v1, SH06-F v6, SH07-A v8, SH07-B v4, SH07-C v5, SH07-D v6, SH07-E v1

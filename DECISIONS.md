@@ -12,3 +12,4 @@
 | 2026-12-24 | `TASK_TRACKER.md` holds the live tasks; `TASK_BOARD.md` keeps the history | CD | Avoids two lists that disagree |
 | 2026-12-24 | The film gets surround sound with height | EP | Asked for Dolby Atmos |
 | 2026-12-24 | Mix in 7.1.4 inside the assembler; buy nothing for now | CD, TD | The mix is free. Only the official Atmos file needs paid tools, and that can wait |
+| 2026-12-25 | Scene 1 opens on a partial eclipse, about a third covered | EP | The script saves the full eclipse for later |
