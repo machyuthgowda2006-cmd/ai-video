@@ -19,7 +19,6 @@
 
 ## Waiting for the Executive Producer
 - Downloads of a free voice model and a free song model; where a song belongs, since the script has none.
-- The Scene 2 angle plan (`preproduction/shot_lists/scene_02_angles.md`) and the look of the Ash-Scouts.
 
 ## Active Blockers
 None.

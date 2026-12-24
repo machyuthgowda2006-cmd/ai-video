@@ -8,4 +8,3 @@
 ## Waiting for the Executive Producer
 1. Download of a free voice model (`F1-06`).
 2. Download of a free song model, and where a song belongs (`FF-01`).
-3. Scene 2 angle plan and the look of the Ash-Scouts (`F2-01`, `F2-02`).

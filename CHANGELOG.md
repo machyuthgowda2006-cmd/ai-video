@@ -41,3 +41,5 @@
 ## 2026-12-25
 - **[Executive Producer]** Approved the partial-eclipse sky in SH01-A and SH01-B.
 - **[Executive Producer]** Gave the Scene 1 clips the graphics card before the long Blender render.
+- **[Executive Producer]** Approved the Scene 2 angle plan.
+- **[Creative chat]** Wrote picture and movement prompts for all 42 Scene 2 angles. Not tested yet.

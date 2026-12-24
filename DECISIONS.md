@@ -15,3 +15,4 @@
 | 2026-12-25 | Scene 1 opens on a partial eclipse, about a third covered | EP | The script saves the full eclipse for later |
 | 2026-12-25 | Scene 1 clips use the graphics card first, the long Blender render after them | EP | The clips need about 10 hours, the render about 37 |
 | 2026-12-25 | The Blender shot fixes finish before the Scene 1 clips start | EP, as reported by the Blender chat | Several fixes were already under way. The long render still comes after the clips (proposed, not confirmed) |
+| 2026-12-25 | Scene 2 has 42 angles; the Ash-Scouts are dark shapes with hidden faces; Nyx-7 follows Kaelen through the door | EP | Approved with the angle plan |

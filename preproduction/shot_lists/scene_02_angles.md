@@ -1,6 +1,6 @@
 # SCENE 2 ANGLE PLAN: THE MARKET OF WHISPERING LANTERNS
 
-**Status:** Draft, waiting for the Executive Producer's approval.
+**Status:** Approved by the Executive Producer, 2026-12-25.
 **Length:** 02:30 to 05:00, exactly 150 s. **42 angles.** About 11 hours on the graphics card for one take of each.
 **No dialogue**, so no lip-sync. Sound and movement carry the scene: a slow first half, then a chase.
 
@@ -58,10 +58,10 @@
 - **Kaelen:** gauntlet on the left arm, satchel on the right hip, as in `continuity_rules.md`.
 - **The gauntlet glows** in every shot until SH03-C covers it. It stays dim until SH06-A.
 
-## Decisions for the Executive Producer
+## Decided with the approval
 
 1. **The Ash-Scouts have no reference image.** The script calls them tall, ash-cloaked silhouettes with iron boots.
-   Suggestion: keep them as dark shapes with hidden faces.
+   They stay dark shapes with hidden faces.
 2. **Nyx-7 goes through the door with Kaelen (SH08-E).** The script does not say so, but it is with him in Scene 3.
 
 ## Risks

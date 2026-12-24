@@ -32,8 +32,9 @@ Every scene repeats the Scene 1 steps: angle plan, stills, clips, voices, lip-sy
 
 | ID | Task | Priority | Depends on | Who | Status | Details | Test | Result |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `F2-01` | Scene 2 angle plan | P2 | - | CD | `[?]` | `scene_02_angles.md` | Adds up to 150 s; every script beat present; EP approval | Draft, waiting for approval |
-| `F2-02` | Look of the Ash-Scouts | P2 | - | EP | `[?]` | No reference image exists | EP approval | Suggested: always silhouettes |
+| `F2-01` | Scene 2 angle plan | P2 | - | CD | `[x]` | `scene_02_angles.md`, 42 angles | Adds up to 150 s; every script beat present; EP approval | Approved 2026-12-25 |
+| `F2-02` | Look of the Ash-Scouts | P2 | Card time | CD | `[ ]` | Dark shapes with hidden faces: agreed. First still is SH04-A | EP approves the first still | - |
+| `F2-04` | Scene 2 prompts | P2 | `F2-01` | CD | `[~]` | `scene_02_prompts.md` | Same angles as the plan; references exist in time; then real stills | Written and cross-checked; no still made yet |
 | `F2-03` | Rest of Scene 2 | P2 | `F1-11`, `F2-01`, `F2-02` | CD | `[ ]` | Second scene, no dialogue | As Scene 1 | - |
 | `F3-01` to `F12-01` | Scenes 3 to 12, one task each | P3 | Scene before it | CD | `[ ]` | Four open script points in `continuity_rules.md`, section 3 | As Scene 1 | - |
 
