@@ -16,7 +16,7 @@
 | Whole film | about 360 clips | 0 | 0 | 0:00 of 30:00 |
 
 ## Waiting for the Executive Producer
-- A look at the four test stills (`quality_control/visual/scene_01_review.md`).
+- Approval of the Scene 1 storyboard, 35 stills (`quality_control/visual/scene_01_review.md`). Animation starts after that.
 
 ## Active Blockers
 None.
