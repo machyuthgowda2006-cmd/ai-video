@@ -17,7 +17,6 @@
 
 ## Waiting for the Executive Producer
 - A look at the four test stills (`quality_control/visual/scene_01_review.md`).
-- Which project uses the graphics card first: Scene 1 or the separate Blender render.
 
 ## Active Blockers
 None.
