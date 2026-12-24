@@ -30,3 +30,4 @@
 - **[Executive Producer]** Approved the Scene 1 storyboard, then sent a new director's brief that asks for an anime look.
 - **[Creative chat]** Wrote `preproduction/directors_report.md`. Prepared new prompts for SH01-B and SH04-D. Animation waits for the look decision.
 - **[Executive Producer]** Decided that the film stays photorealistic, not anime.
+- **[Creative chat]** With the owner's approval, added a list of character and Reliquary changes by scene to `continuity_rules.md`. Four points the script leaves open wait for the owner.
