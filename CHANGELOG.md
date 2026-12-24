@@ -17,3 +17,4 @@
 - **[Claude Code]** Wrote the technical architecture, MCP registry and installation guide (`TECH-02`, in `REVIEW` until the first install is confirmed).
 - **[Claude Code]** Installed ComfyUI and Wan 2.2 5B in `C:\AI` and generated the first test clip (640x352, 25 frames, 8 steps, 98 s on battery). Full-size benchmark still to run (`TECH-04`).
 - **[Claude Code]** Benchmarked Wan 2.2 5B (`TECH-04`): 5 seconds at 1280x704 in 20 min 28 s. Costume held; Kaelen's face drifted during a large head turn. `TECH-02` and `TECH-03` completed.
+- **[Claude Code]** Second Wan 2.2 5B test with a nearly still head: Kaelen's face held; eye colour shifted after a blink.

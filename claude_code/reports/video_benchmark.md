@@ -3,7 +3,8 @@
 **Task:** `TECH-04`
 **Author:** Claude Code
 **Run:** 2026-12-24, on the project PC (RTX 5050 Laptop 8 GB, 23.3 GB RAM)
-**Result:** It runs, and costume detail is strong. **Kaelen's face does not survive a large head turn.**
+**Result:** It runs, and costume detail is strong. **Kaelen's face holds when his
+head stays nearly still, but not through a large turn.** His eye colour shifted after a blink.
 
 ## Measurements
 
@@ -35,6 +36,29 @@ Judged by eye from six frames, one per second.
 | Following the prompt | **Partial.** Asked for a slight turn to his left; he turned far to his right. The blink worked |
 
 The reference shows Kaelen only from the front, so the model has to invent his profile.
+
+## Second run: head nearly still
+
+Same still, seed and settings; only the movement in the prompt changed. It took 20 min 27 s, with at least
+1.0 GB of RAM free and 41.0 GB committed at peak. It passed the same QC checks. Judged from 13 frames, plus
+a close view of the eyes.
+
+| Point | Verdict |
+| :--- | :--- |
+| Face shape, beard, side braids | **Pass.** Recognisably Kaelen for all 5 seconds |
+| Costume and gauntlet | **Pass.** |
+| Eye colour | **Fail.** Blue-grey at the start, brown after the blink |
+| Blink | **Weak.** Uneven, and the lids stay heavy for about 2 s |
+| Small faults | Skin gets redder, a forehead mark appears, and a wisp of hair smears near the end |
+
+So small movement fixes the changing face. For close-ups, state the eye colour in the prompt and avoid blinks
+until a test shows the colour holds.
+
+> Cinematic medium shot of a weathered cartographer in a dark blue leather coat and brown leather harness.
+> He faces the camera the whole time, his head almost still, holding eye contact. He breathes slowly, blinks
+> once, and his eyes narrow slightly. A light breeze moves loose strands of his hair. The amber crystal in his
+> brass gauntlet glows and pulses softly. Locked-off camera, realistic skin and leather texture, subtle natural
+> movement.
 
 ## What this means
 
