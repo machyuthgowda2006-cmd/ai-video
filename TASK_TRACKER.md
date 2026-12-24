@@ -14,7 +14,7 @@ The live list of everything left to finish the film. `TASK_BOARD.md` keeps the h
 | `F1-01` | Angle plan | P1 | - | CD | `[x]` | 35 angles and a title card, `scene_01_angles.md` | Adds up to 150 s; EP approval | Approved 2026-12-24 |
 | `F1-02` | Storyboard stills | P1 | `F1-01` | CD | `[x]` | 35 stills, `scene_01_review.md` | Checked by eye; EP approval | Approved 2026-12-24 |
 | `F1-03` | Test clips | P1 | `F1-02` | CD | `[~]` | SH05-B and SH06-A. SH01-A waits for the graphics card | `qc.py`, then face, hands and edges by eye | See `TEST_REPORT.md` |
-| `F1-04` | Other 32 clips | P1 | `F1-03`, card time | CD | `[?]` | About 9 hours on the graphics card, before retakes | Same as `F1-03` | Card sharing with the Blender render is undecided |
+| `F1-04` | Other 32 clips | P1 | `F1-03` | CD | `[ ]` | About 9 hours on the graphics card, before retakes | Same as `F1-03` | EP gave the film the card first, 2026-12-25 |
 | `F1-05` | Sound effects and music | P1 | - | CD | `[?]` | 12 cues from `audio/scene_01_synth.py` | Loudness, length, effects against music; EP listens | Measured; not yet approved by ear |
 | `F1-06` | Voices | P1 | Download approval | CD, TD | `[?]` | Free voice model, not installed | Lines match the script word for word | - |
 | `F1-07` | Lip-sync | P1 | `F1-03`, `F1-06` | CD, TD | `[!]` | MuseTalk 1.5, not installed. SH05-B, SH05-C, SH10-B | Mouth matches the voice; face stays the same | - |

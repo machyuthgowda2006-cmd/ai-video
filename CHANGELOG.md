@@ -40,3 +40,4 @@
 
 ## 2026-12-25
 - **[Executive Producer]** Approved the partial-eclipse sky in SH01-A and SH01-B.
+- **[Executive Producer]** Gave the Scene 1 clips the graphics card before the long Blender render.

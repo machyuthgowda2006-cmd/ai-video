@@ -18,7 +18,6 @@
 | Whole film | about 360 clips | 0 | 0 | 0:00 of 30:00 |
 
 ## Waiting for the Executive Producer
-- When the other 32 Scene 1 clips may use the graphics card, now that the first test clip has passed.
 - Downloads of a free voice model and a free song model; where a song belongs, since the script has none.
 - The Scene 2 angle plan (`preproduction/shot_lists/scene_02_angles.md`) and the look of the Ash-Scouts.
 
