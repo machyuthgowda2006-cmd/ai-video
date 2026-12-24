@@ -18,7 +18,7 @@
 | Whole film | about 360 clips | 0 | 0 | 0:00 of 30:00 |
 
 ## Waiting for the Executive Producer
-- Downloads of a free voice model and a free song model; where a song belongs, since the script has none.
+- Download of a free song model; where a song belongs, since the script has none.
 
 ## Active Blockers
 None.

@@ -16,7 +16,7 @@ The live list of everything left to finish the film. `TASK_BOARD.md` keeps the h
 | `F1-03` | Test clips | P1 | `F1-02` | CD | `[!]` | SH05-B and SH06-A. SH01-A waits for the graphics card | `qc.py`, then face, hands and edges by eye | See `TEST_REPORT.md` |
 | `F1-04` | Other 32 clips | P1 | `F1-03` | CD | `[!]` | About 9 hours on the graphics card, before retakes | Same as `F1-03` | Waits for the Blender fixes to finish |
 | `F1-05` | Sound effects and music | P1 | - | CD | `[?]` | 12 cues from `audio/scene_01_synth.py` | Loudness, length, effects against music; EP listens | Measured; not yet approved by ear |
-| `F1-06` | Voices | P1 | Download approval | CD, TD | `[?]` | Free voice model, not installed | Lines match the script word for word | - |
+| `F1-06` | Voices | P1 | Card time | TD, CD | `[~]` | VoxCPM2, approved by the EP and downloading (reported by the technical chat) | Lines match the script word for word; EP listens | Not tested yet |
 | `F1-07` | Lip-sync | P1 | `F1-03`, `F1-06` | CD, TD | `[!]` | MuseTalk 1.5, not installed. SH05-B, SH05-C, SH10-B | Mouth matches the voice; face stays the same | - |
 | `F1-08` | Timeline with 35 angles | P1 | - | TD | `[x]` | Commit `fbaf10c`. Stills stand in for missing clips; one approved clip per angle | Assembler tests | 13 of 13 pass, run again by CD 2026-12-24 |
 | `F1-09` | One orange frame in SH09-A | P2 | SH09-A clip | CD | `[!]` | Exactly one frame, added in FFmpeg | Frame-by-frame check | - |
@@ -24,7 +24,7 @@ The live list of everything left to finish the film. `TASK_BOARD.md` keeps the h
 | `F1-11` | Join, review and score Scene 1 | P1 | all above | CD | `[!]` | Ten categories out of 10 | `qc.py` at 150 s; EP approval | - |
 | `F1-12` | Partial eclipse in SH01-A and SH01-B | P1 | - | EP | `[x]` | Version 8 of both stills: about a third covered | Compared with the script; EP approval | Approved 2026-12-25 |
 | `F1-13` | Kaelen's back in SH09-B | P1 | Card time | CD | `[ ]` | Strap, satchel and braid missing; brass on both arms. Use the mirrored reference | By eye; EP approval | - |
-| `F1-14` | Surround mix with height (Dolby Atmos layout) | P2 | `F1-05` | TD | `[~]` | Built into the assembler: `surround.py`. The creative chat's test mix is in `C:\AI\mixes` | Tests; loudness; where each sound comes from; EP listens | Test mix measured; not approved by ear. No voices yet |
+| `F1-14` | Surround mix with height (Dolby Atmos layout) | P2 | `F1-05` | TD | `[?]` | `surround.py`, commit `0fc1482`: 7.1.4, Eclipsa, 5.1 and headphone versions. CD asked for two position changes (wings, horn) | Tests; loudness; where each sound comes from; EP listens | Files and levels checked by CD; not approved by ear. No voices yet |
 
 ## Scenes 2 to 12
 

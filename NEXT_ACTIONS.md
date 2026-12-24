@@ -6,5 +6,5 @@
 3. Draft the Scene 3 angle plan.
 
 ## Waiting for the Executive Producer
-1. Download of a free voice model (`F1-06`).
-2. Download of a free song model, and where a song belongs (`FF-01`).
+1. Download of a free song model, and where a song belongs (`FF-01`).
+2. Listen to the Scene 1 sound and the surround headphone version (`F1-05`, `F1-14`).

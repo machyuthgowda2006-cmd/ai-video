@@ -10,4 +10,4 @@
 the film needs about 125 hours, before retakes. Planning, sound and editing can go on while the card works.
 
 Scene list: `preproduction/scene_breakdown/scene_breakdown.md`. Phases: `preproduction/production_schedule/production_schedule.md`.
-Tasks: `TASK_TRACKER.md`.
+Tasks: `TASK_TRACKER.md`. Who does what, and in what order: `claude_code/reports/execution_plan.md`.

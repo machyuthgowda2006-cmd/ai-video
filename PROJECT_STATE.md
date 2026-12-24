@@ -16,7 +16,7 @@ version. There are no voices, lip-sync or finished minutes yet.
 | Character, place and continuity rules | `production_bible/` |
 | Stills, clips and models | `C:\AI\stills\board`, `C:\AI\clips`, `C:\AI\ComfyUI` (outside Git) |
 | Sound and music | Made by `python audio/scene_01_synth.py`; the WAV files stay out of Git |
-| Surround test mix | `C:\AI\mixes`; the film's version is made by the technical chat |
+| Surround sound | `claude_code/scripts/ffmpeg_pipeline/surround.py`; files in `C:\AI\animatics` |
 | Review verdicts and lessons | `quality_control/visual/scene_01_review.md` |
 
 ## Rules that are easy to forget

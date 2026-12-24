@@ -14,3 +14,5 @@ Only tests that were really run. "By eye" means still frames were inspected.
 | 2026-12-24 | `S01-SH06-A_t1.mp4` | `qc.py` (size, rate, 105 frames, not black or frozen) | Pass |
 | 2026-12-24 | `S01-SH06-A_t1.mp4` | By eye | **Rejected.** Body, ribs, legs and wings hold; the head fails (`B-11`) |
 | 2026-12-24 | Timeline with 35 angles | 13 assembler tests | Pass |
+| 2026-12-25 | Surround tool, commit `0fc1482` | 11 tests on a separate copy | Pass. An earlier run in the shared folder had one error while the files were being edited |
+| 2026-12-25 | Scene 1 surround files | Layout, length, loudness, share of sound per speaker group | Levels and files pass. Wings and horn should move; not listened to |
