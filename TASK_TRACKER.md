@@ -13,15 +13,17 @@ The live list of everything left to finish the film. `TASK_BOARD.md` keeps the h
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `F1-01` | Angle plan | P1 | - | CD | `[x]` | 35 angles and a title card, `scene_01_angles.md` | Adds up to 150 s; EP approval | Approved 2026-12-24 |
 | `F1-02` | Storyboard stills | P1 | `F1-01` | CD | `[x]` | 35 stills, `scene_01_review.md` | Checked by eye; EP approval | Approved 2026-12-24 |
-| `F1-03` | Three test clips | P1 | `F1-02` | CD | `[~]` | SH05-B, SH06-A, SH01-A | `qc.py`, then face, hands and edges by eye | See `TEST_REPORT.md` |
+| `F1-03` | Test clips | P1 | `F1-02` | CD | `[~]` | SH05-B and SH06-A. SH01-A waits for `F1-12` | `qc.py`, then face, hands and edges by eye | See `TEST_REPORT.md` |
 | `F1-04` | Other 32 clips | P1 | `F1-03`, card time | CD | `[?]` | About 9 hours on the graphics card, before retakes | Same as `F1-03` | Card sharing with the Blender render is undecided |
 | `F1-05` | Sound effects and music | P1 | - | CD | `[?]` | 12 cues from `audio/scene_01_synth.py` | Loudness, length, effects against music; EP listens | Measured; not yet approved by ear |
 | `F1-06` | Voices | P1 | Download approval | CD, TD | `[?]` | Free voice model, not installed | Lines match the script word for word | - |
 | `F1-07` | Lip-sync | P1 | `F1-03`, `F1-06` | CD, TD | `[!]` | MuseTalk 1.5, not installed. SH05-B, SH05-C, SH10-B | Mouth matches the voice; face stays the same | - |
-| `F1-08` | Timeline with 35 angles | P1 | - | TD | `[~]` | Stills can stand in for missing clips | Assembler tests | Technical chat reports when done |
+| `F1-08` | Timeline with 35 angles | P1 | - | TD | `[x]` | Commit `fbaf10c`. Stills stand in for missing clips; one approved clip per angle | Assembler tests | 13 of 13 pass, run again by CD 2026-12-24 |
 | `F1-09` | One orange frame in SH09-A | P2 | SH09-A clip | CD | `[!]` | Exactly one frame, added in FFmpeg | Frame-by-frame check | - |
 | `F1-10` | Upscale to 3840x1606 | P2 | `F1-04` | TD | `[!]` | SeedVR2 or a plain resize | `qc.py`; faces compared | - |
 | `F1-11` | Join, review and score Scene 1 | P1 | all above | CD | `[!]` | Ten categories out of 10 | `qc.py` at 150 s; EP approval | - |
+| `F1-12` | Partial eclipse in SH01-A and SH01-B | P1 | - | EP | `[?]` | Version 8 of both stills: about a third covered. The approved ones show totality, which the script saves for later | Compared with the script; EP approval | New stills ready |
+| `F1-13` | Kaelen's back in SH09-B | P1 | Card time | CD | `[ ]` | Strap, satchel and braid missing; brass on both arms. Use the mirrored reference | By eye; EP approval | - |
 
 ## Scenes 2 to 12
 

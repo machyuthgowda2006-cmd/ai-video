@@ -10,3 +10,5 @@
 | `B-06` | The first sound mix hid the map and gear sounds | Opening music too loud | Music lowered, effects raised, measured again | Fixed |
 | `B-07` | The continuity rules kept the gauntlet whole after Scene 11 | The rule said "always" | List of changes by scene | Fixed |
 | `B-08` | Clips get slightly sharper and higher in contrast towards the end | Clip model | Compare joins between clips | Open |
+| `B-09` | Approved SH01-A and SH01-B stills show a total eclipse | The still model drew a full ring; the review missed it | Sun repainted as a partial eclipse, version 8 | Waiting for approval |
+| `B-10` | SH09-B: no strap or satchel, brass on both arms | Kaelen was described only in words, small and out of focus; the review missed it | Redo with the mirrored reference | Open |

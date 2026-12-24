@@ -34,3 +34,4 @@
 - **[Creative chat]** First clip checked: `S01-SH05-B` take 1 passed and is ready for lip-sync.
 - **[Creative chat]** Made a first version of all 12 Scene 1 sound and music cues with `audio/scene_01_synth.py`. Levels measured; nobody has approved it by ear yet.
 - **[Creative chat]** Added the tracker files the Executive Producer asked for, and a draft Scene 2 angle plan.
+- **[Creative chat]** The technical chat spotted two faults in approved stills. Repainted the sun in SH01-A and SH01-B as a partial eclipse (awaiting approval); SH09-B still has to be redone.
