@@ -43,11 +43,12 @@ Model choices and licences are in `model_comparison.md`.
 
 1. **One timeline file per scene drives assembly.** `editing/timelines/scene_NN.json` holds shot lengths,
    cue times, mix levels and subtitle text. Changing the edit means changing that file, not the code.
-2. **Files are named by ID.** `S01-SH05.mp4`, `S01-DLG-02.wav`. The assembler finds them by name, so
+2. **Files are named by ID, one clip per angle.** `S01-SH05-B.mp4`, `S01-DLG-02.wav`. The assembler finds them by name, so
    approving a shot means placing it in `video_generation/approved/`.
 3. **Shots are encoded once.** Each is conformed at delivery quality, then joined without re-encoding.
 4. **Problems stop the build.** A missing file, short clip or speech longer than its slot is an error.
-   `--allow-missing` is the explicit exception and lists what is missing.
+   `--allow-missing` is the explicit exception and lists what is missing. With `--stills DIR`, a missing
+   clip shows its still, `DIR/<shot id>.png`. A shot with a `title` is a title card made by the assembler.
 5. **Ducking follows the cue times**, not the signal, so the result is repeatable: music and effects drop
    6 dB while a line plays, with 0.25 s ramps.
 6. **One GPU job at a time.** 8 GB of VRAM does not hold two of these models.
@@ -69,7 +70,9 @@ python claude_code/scripts/ffmpeg_pipeline/assemble.py editing/timelines/scene_0
 python tools/verification/qc.py editing/exports/scene_01.mp4 --seconds 150 --lufs -14
 ```
 
-Add `--allow-missing --quality draft` to the first command for an animatic with labelled slates.
+Add `--allow-missing --quality draft` to the first command for an animatic with labelled slates. For a storyboard
+animatic, also add `--stills C:/AI/stills/clip_input`. Its quality check then reports the stills as a frozen picture,
+which is expected.
 
 Tests:
 

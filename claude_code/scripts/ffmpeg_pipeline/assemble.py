@@ -4,7 +4,8 @@
 
 Paths inside the timeline are relative to --root (default: current directory). With
 --allow-missing, absent shots become labelled slates and absent sounds stay silent, which
-gives a timed animatic. Standard library and FFmpeg only.
+gives a timed animatic. --stills DIR shows DIR/<shot id>.png instead of a slate. A shot with
+"title" is a title card and needs no source. Standard library and FFmpeg only.
 """
 import argparse
 import json
@@ -16,6 +17,8 @@ from pathlib import Path
 
 SAMPLE_RATE = 48000
 FONT = "C\\:/Windows/Fonts/arial.ttf"
+TITLE_FONT = "C\\:/Windows/Fonts/georgia.ttf"
+TITLE_FADE = 0.75
 ENCODERS = {
     "final": ["-c:v", "libx264", "-preset", "medium", "-crf", "16"],
     "draft": ["-c:v", "libx264", "-preset", "ultrafast", "-crf", "23"],
@@ -71,19 +74,41 @@ def resolve(item, root, allow_missing):
     raise PipelineError(f"{item['id']}: missing media {item.get('source')!r}")
 
 
-def conform_shot(shot, source, timeline, encoder, out):
+def find_still(shot, stills):
+    path = Path(stills) / f"{shot['id']}.png" if stills else None
+    return path if path and path.is_file() else None
+
+
+def title_picture(shot, work):
+    # textfile avoids escaping quotes, colons and percent signs in the title.
+    text = work / f"{shot['id']}.txt"
+    text.write_text(shot["title"], encoding="utf-8")
+    fade = min(TITLE_FADE, shot["seconds"] / 3)
+    return (f"drawtext=fontfile='{TITLE_FONT}':textfile='{text.as_posix().replace(':', chr(92) + ':')}':"
+            f"expansion=none:fontcolor=0xE0E0E0:fontsize=w/26:x=(w-tw)/2:y=(h-th)/2,"
+            f"fade=t=in:d={fade:.3f},fade=t=out:st={shot['seconds'] - fade:.3f}:d={fade:.3f}")
+
+
+def conform_shot(shot, source, timeline, encoder, out, still=None):
     """Encode one shot at delivery size, frame rate and exact length."""
     width, height, fps = timeline["width"], timeline["height"], timeline["fps"]
-    if source:
+    fill = (f"scale={width}:{height}:force_original_aspect_ratio=increase:"
+            f"flags=lanczos:out_color_matrix=bt709:out_range=tv,crop={width}:{height}")
+    if shot.get("title"):
+        inputs = ["-f", "lavfi", "-i", f"color=black:s={width}x{height}:r={fps}"]
+        picture = title_picture(shot, out.parent)
+    elif source:
         start = shot.get("in", 0)
         available = media_duration(source) - start
         if available < shot["seconds"] - 0.5 / fps and not shot.get("hold_last_frame"):
             raise PipelineError(f"{shot['id']}: needs {shot['seconds']} s, source has {available:.2f} s")
         inputs = ["-ss", start, "-i", source]
-        picture = (f"fps={fps},scale={width}:{height}:force_original_aspect_ratio=increase:"
-                   f"flags=lanczos:out_color_matrix=bt709:out_range=tv,crop={width}:{height}")
+        picture = f"fps={fps},{fill}"
         if shot.get("hold_last_frame"):
             picture += f",tpad=stop_mode=clone:stop_duration={shot['seconds']}"
+    elif still:
+        inputs = ["-loop", 1, "-framerate", fps, "-i", still]
+        picture = fill
     else:
         inputs = ["-f", "lavfi", "-i", f"color=0x202428:s={width}x{height}:r={fps}"]
         label = re.sub(r"[^\w .-]", "", f"{shot['id']}  {shot.get('note', '')}")
@@ -179,10 +204,13 @@ def subtitles(timeline):
                      for n, c in enumerate(cues, 1))
 
 
-def assemble(timeline_path, out, root=Path("."), allow_missing=False, quality="final"):
+def assemble(timeline_path, out, root=Path("."), allow_missing=False, quality="final", stills=None):
     timeline, out, root = load_timeline(timeline_path), Path(out), Path(root)
     # Resolve everything first, so a missing file fails before any slow encoding.
-    shots = [(shot, resolve(shot, root, allow_missing)) for shot in timeline["shots"]]
+    shots = [(shot, None if shot.get("title") else resolve(shot, root, allow_missing))
+             for shot in timeline["shots"]]
+    absent = [shot for shot, source in shots if source is None and not shot.get("title")]
+    standins = {shot["id"]: find_still(shot, stills) for shot in absent}
     sounds = {cue["id"]: resolve(cue, root, allow_missing) for cue in timeline["audio"]}
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="assemble_") as folder:
@@ -191,7 +219,8 @@ def assemble(timeline_path, out, root=Path("."), allow_missing=False, quality="f
         parts = []
         for number, (shot, source) in enumerate(shots):
             parts.append(work / f"{number:03}.mp4")
-            conform_shot(shot, source, timeline, ENCODERS[quality], parts[-1])
+            conform_shot(shot, source, timeline, ENCODERS[quality], parts[-1],
+                         standins.get(shot["id"]))
         listing = work / "shots.txt"
         listing.write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
         inputs = ["-f", "concat", "-i", listing, "-i", mix]
@@ -207,7 +236,8 @@ def assemble(timeline_path, out, root=Path("."), allow_missing=False, quality="f
         out.write_bytes(partial.read_bytes())
     return {
         "output": str(out), "frames": timeline["frames"], "seconds": timeline["seconds"], "audio": levels,
-        "missing_shots": [shot["id"] for shot, source in shots if source is None],
+        "still_shots": [name for name, still in standins.items() if still],
+        "missing_shots": [name for name, still in standins.items() if not still],
         "missing_audio": [cue for cue, source in sounds.items() if source is None],
     }
 
@@ -218,10 +248,12 @@ def main():
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--root", type=Path, default=Path("."))
     p.add_argument("--allow-missing", action="store_true")
+    p.add_argument("--stills", type=Path, help="with --allow-missing, folder of <shot id>.png stand-ins")
     p.add_argument("--quality", choices=ENCODERS, default="final")
     a = p.parse_args()
     try:
-        print(json.dumps(assemble(a.timeline, a.out, a.root, a.allow_missing, a.quality), indent=2))
+        print(json.dumps(assemble(a.timeline, a.out, a.root, a.allow_missing, a.quality,
+                                  a.stills), indent=2))
     except PipelineError as error:
         sys.exit(f"error: {error}")
 

@@ -79,6 +79,39 @@ class AssembleTest(unittest.TestCase):
             self.build(path)
         self.assertEqual(self.build(path, allow_missing=True)["missing_shots"], ["X"])
 
+    def test_still_stands_in_for_a_missing_shot(self):
+        stills = self.dir / "stills"
+        stills.mkdir()
+        assemble.ffmpeg("-f", "lavfi", "-i", "color=red:s=320x176", "-frames:v", 1, stills / "X.png")
+        path = self.timeline(shots=[{"id": "X", "seconds": 3, "source": "nope.mp4"},
+                                    {"id": "A", "seconds": 3, "source": "a.mp4"}])
+        report = self.build(path, allow_missing=True, stills=stills)
+        self.assertEqual((report["still_shots"], report["missing_shots"], report["frames"]), (["X"], [], 144))
+        red, green, blue = self.pixel(1)
+        self.assertGreater(red, 200)
+        self.assertLess(max(green, blue), 50)
+
+    def test_stills_never_replace_a_shot_in_a_strict_build(self):
+        path = self.timeline(shots=[{"id": "X", "seconds": 6, "source": "nope.mp4"}])
+        with self.assertRaisesRegex(assemble.PipelineError, "X: missing media"):
+            self.build(path, stills=self.dir)
+
+    def test_title_card_needs_no_source(self):
+        shots = [{"id": "A", "seconds": 3, "source": "a.mp4"}, {"id": "T", "seconds": 3, "title": "IT'S: 100%"}]
+        report = self.build(self.timeline(shots=shots))
+        self.assertEqual((report["missing_shots"], report["frames"]), ([], 144))
+        self.assertLess(max(self.pixel(4.5)), 40)
+        self.assertGreater(max(self.frame(4.5)), 120)
+
+    def frame(self, second):
+        raw = self.dir / "frame.rgb"
+        assemble.ffmpeg("-ss", second, "-i", self.dir / "out.mp4", "-frames:v", 1, "-pix_fmt", "rgb24",
+                        "-f", "rawvideo", raw)
+        return raw.read_bytes()
+
+    def pixel(self, second):
+        return tuple(self.frame(second)[:3])
+
     def test_short_source_is_an_error_unless_held(self):
         shot = {"id": "A", "seconds": 6, "source": "a.mp4"}
         with self.assertRaisesRegex(assemble.PipelineError, "needs 6 s"):
@@ -105,6 +138,17 @@ class SceneOneTimelineTest(unittest.TestCase):
     def test_length_and_format(self):
         t = self.timeline
         self.assertEqual((t["seconds"], t["width"], t["height"], t["fps"]), (150, 3840, 1606, 24))
+
+    def test_shots_match_the_approved_angle_plan(self):
+        plan = (REPO / "preproduction/shot_lists/scene_01_angles.md").read_text(encoding="utf-8")
+        rows = re.findall(r"^\| (SH\d\d(?:-[A-Z])?) \| (\d\d):([\d.]+) \| ([\d.]+) \|", plan, re.M)
+        planned = [("S01-" + angle, int(m) * 60 + float(s), float(use)) for angle, m, s, use in rows]
+        cut, start = [], 0
+        for shot in self.timeline["shots"]:
+            cut.append((shot["id"], start, shot["seconds"]))
+            start += shot["seconds"]
+        self.assertEqual(len(planned), 36)
+        self.assertEqual(cut, planned)
 
     def test_dialogue_matches_the_screenplay_word_for_word(self):
         script = plain((REPO / "source/movie_script/the_hollow_crown_of_ashenvale_30min_script.md")
