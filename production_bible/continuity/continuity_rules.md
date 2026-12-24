@@ -5,6 +5,8 @@ All generated images and video clips must pass these continuity checks before mo
 ## 1. Non-Negotiable Asset Locks
 - **Kaelen Voss (`01_kaelen_voss.jpg`):**
   - Arcane brass/amber gauntlet is ALWAYS on his **LEFT** forearm/hand; right forearm wears a plain brown leather bracer.
+  - **Blue-grey** eyes in every shot, including after a blink.
+  - His left hand is gloved by the gauntlet; his right hand is **bare**.
   - Two thin side braids + short trimmed beard/stubble; weathered navy-blue longcoat with brown leather pauldrons.
   - Cross-body satchel hangs on his **RIGHT** hip; vials on his **LEFT** hip.
 - **Vaelith (`02_vaelith_glass_oracle.jpg`):**

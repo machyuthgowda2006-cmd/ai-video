@@ -20,3 +20,7 @@
 - **[Claude Code]** Second Wan 2.2 5B test with a nearly still head: Kaelen's face held; eye colour shifted after a blink.
 - **[Claude Code]** Installed FLUX.2 klein 4B and tested stills for `S01-SH05`: Kaelen matches his reference with two crops and a detailed prompt, about 20 s per image.
 - **[Claude Code]** Added `MASTER_PROMPT.md`: the Executive Producer moved Antigravity's creative role to a new Claude chat.
+
+## 2026-12-24
+- **[Creative chat]** Added Kaelen's blue-grey eyes, face scratches and bare right hand to the bible and continuity rules.
+- **[Creative chat]** Split Scene 1 into 35 angles that add up to 2:30, and rewrote the prompts per angle with the benchmark lessons. Awaiting approval.

@@ -8,7 +8,7 @@
 
 ## 1. Kaelen Voss — Main Protagonist
 - **Reference Image:** `source/character_references/01_kaelen_voss.jpg`
-- **Identity & Face:** Human male, late 20s–30s, rugged features, short trimmed beard/stubble, shoulder-length tousled dark-brown hair with two thin braided locks framing the neck.
+- **Identity & Face:** Human male, late 20s–30s, rugged features, short trimmed beard/stubble, shoulder-length tousled dark-brown hair with two thin braided locks framing the neck. **Blue-grey eyes**, heavy brows, and faint healed scratches on the forehead and cheeks.
 - **Costume & Proportions:** Weathered dark navy-blue leather longcoat with brass buckles and layered brown leather shoulder pauldrons; brown laced linen/leather tunic and vest underneath; dark brown trousers and cuffed buckled leather boots.
 - **Signature Accessories:**
   - **Left forearm/hand:** Ornate golden-brass arcane gauntlet embedded with glowing amber-orange crystals.
