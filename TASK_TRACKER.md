@@ -24,7 +24,7 @@ The live list of everything left to finish the film. `TASK_BOARD.md` keeps the h
 | `F1-11` | Join, review and score Scene 1 | P1 | all above | CD | `[!]` | Ten categories out of 10 | `qc.py` at 150 s; EP approval | - |
 | `F1-12` | Partial eclipse in SH01-A and SH01-B | P1 | - | EP | `[x]` | Version 8 of both stills: about a third covered | Compared with the script; EP approval | Approved 2026-12-25 |
 | `F1-13` | Kaelen's back in SH09-B | P1 | Card time | CD | `[ ]` | Strap, satchel and braid missing; brass on both arms. Use the mirrored reference | By eye; EP approval | - |
-| `F1-14` | Surround mix with height (Dolby Atmos layout) | P2 | `F1-05` | TD | `[?]` | `surround.py`, commit `0fc1482`: 7.1.4, Eclipsa, 5.1 and headphone versions. CD asked for two position changes (wings, horn) | Tests; loudness; where each sound comes from; EP listens | Files and levels checked by CD; not approved by ear. No voices yet |
+| `F1-14` | Surround mix with height (Dolby Atmos layout) | P2 | `F1-05` | TD | `[?]` | `surround.py`, commits `0fc1482` and `2fe8071`: 7.1.4, Eclipsa, 5.1 and headphone versions. Wings and horn moved as CD asked | Tests; loudness; where each sound comes from; EP listens | Files and levels checked by CD; not approved by ear. No voices yet |
 
 ## Scenes 2 to 12
 
