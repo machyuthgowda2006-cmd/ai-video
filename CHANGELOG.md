@@ -15,3 +15,4 @@
 - **[Claude Code]** Wrote `claude_code/reports/model_comparison.md` from current sources; `TECH-01` moved to `REVIEW` pending the owner's model choice. No models downloaded.
 - **[Claude Code]** Built and tested the FFmpeg assembler (`TECH-05`) and technical QC (`TECH-06`); 19 tests pass. Added `editing/timelines/scene_01.json` and rendered a silent Scene 1 animatic of labelled slates.
 - **[Claude Code]** Wrote the technical architecture, MCP registry and installation guide (`TECH-02`, in `REVIEW` until the first install is confirmed).
+- **[Claude Code]** Installed ComfyUI and Wan 2.2 5B in `C:\AI` and generated the first test clip (640x352, 25 frames, 8 steps, 98 s on battery). Full-size benchmark still to run (`TECH-04`).
