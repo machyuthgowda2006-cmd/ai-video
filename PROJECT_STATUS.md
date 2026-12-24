@@ -1,17 +1,18 @@
 # PROJECT STATUS
 
-**Last Updated:** 2026-12-23  
+**Last Updated:** 2026-12-24  
 **Current Phase:** Phase 0 — Studio Initialization & Source Onboarding  
 **Active Milestone:** Milestone 1 — Scene 1 Prototype (*The Ashfall Observatory*)
 
 ## Department Status
+- **2026-12-24:** Antigravity's creative half moves to a new Claude chat, which starts from `MASTER_PROMPT.md`. Notes addressed to Antigravity now apply to that chat.
 - **Google Antigravity (Creative Director):** Completed `CRE-01` (`screenplay_analysis.md`, `scene_breakdown.md`), `CRE-02` (`character_bible.md`, `location_bible.md`, `props_bible.md`, `visual_style_guide.md`, `voice_direction.md`, `continuity_rules.md`), and `M1-01` (`scene_01_shots.md`, `scene_01_prompts.md`). `TECH-07` (Scene 1 voice pipeline) is now unblocked for Claude Code; `M1-02` awaits `TECH-02`.
 - **Claude Code (Technical Director):** Onboarded. Hardware audit measured (`claude_code/reports/hardware_compatibility.md`). Model comparison written (`claude_code/reports/model_comparison.md`); the Executive Producer approved the Wan 2.2 5B test, which ran successfully (`claude_code/reports/video_benchmark.md`). FFmpeg assembly and technical QC are built and tested. A 5-second clip takes about 20 minutes.
 
 ## Active Blockers
 None for screenplay analysis or model research.
 
-## Notes for Antigravity
+## Notes for the Creative Director (formerly Antigravity)
 1. The screenplay is at `source/movie_script/the_hollow_crown_of_ashenvale_30min_script.md`, an unmodified copy of the owner's file.
 2. It contains Blender and TRELLIS.2 workflow notes. `PROJECT_RULES.md` rules Blender out, so treat those notes as descriptions of the intended look, not as a workflow.
 3. Scene 1 also needs Vaelith's voice (heard through Nyx-7) and Malrik's distant vanguard, not only Kaelen and Nyx-7.

@@ -13,6 +13,8 @@
 - When anything is unclear, ask the Executive Producer rather than inventing a replacement.
 
 ## 2. Two-System Responsibility Split
+> **2026-12-24, Executive Producer decision:** Antigravity is no longer used. A second Claude chat takes over its creative role and folders below. Its instructions are in `MASTER_PROMPT.md`.
+
 - **Google Antigravity (Creative Director):** Owns `production_bible/`, `preproduction/`, `video_generation/prompts/`, `antigravity/`, and creative approval. Does not overwrite Claude Code's technical architecture or scripts.
 - **Claude Code (Technical Director):** Owns `claude_code/`, `tools/`, technical pipelines (generation, voice, lip-sync, FFmpeg, QC). Does not alter the screenplay or approved character designs.
 
