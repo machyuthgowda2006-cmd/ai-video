@@ -53,17 +53,17 @@
     {"id": "S01-DLG-02", "bus": "dialogue", "start": 60, "end": 67, "source": "audio/dialogue/S01-DLG-02.wav", "text": "You're three days late, bird. And you smell like furnace ash."},
     {"id": "S01-DLG-03", "bus": "dialogue", "start": 73, "end": 93, "source": "audio/dialogue/S01-DLG-03.wav", "text": "The Cinder King has crossed the Salt Ridge. If the meridian aligns before you reach the Glass Sanctum, the Reliquary wakes. Bring the gauntlet. Trust no shadow."},
     {"id": "S01-DLG-04", "bus": "dialogue", "start": 140, "end": 143, "source": "audio/dialogue/S01-DLG-04.wav", "text": "We leave now."},
-    {"id": "S01-SFX-01", "bus": "sfx", "start": 0, "end": 16, "source": "audio/sound_effects/S01-SFX-01.wav"},
+    {"id": "S01-SFX-01", "place": "around", "bass": true, "bus": "sfx", "start": 0, "end": 16, "source": "audio/sound_effects/S01-SFX-01.wav"},
     {"id": "S01-SFX-02", "bus": "sfx", "start": 16, "end": 30, "source": "audio/sound_effects/S01-SFX-02.wav"},
     {"id": "S01-SFX-03", "bus": "sfx", "start": 30, "end": 45, "source": "audio/sound_effects/S01-SFX-03.wav"},
-    {"id": "S01-SFX-04", "bus": "sfx", "start": 45, "end": 58, "source": "audio/sound_effects/S01-SFX-04.wav"},
-    {"id": "S01-SFX-05", "bus": "sfx", "start": 96, "end": 115, "source": "audio/sound_effects/S01-SFX-05.wav"},
-    {"id": "S01-SFX-06", "bus": "sfx", "start": 115, "end": 130, "source": "audio/sound_effects/S01-SFX-06.wav"},
+    {"id": "S01-SFX-04", "place": "overhead", "place_to": "front", "arrive": 3, "bus": "sfx", "start": 45, "end": 58, "source": "audio/sound_effects/S01-SFX-04.wav"},
+    {"id": "S01-SFX-05", "place": "wide", "bus": "sfx", "start": 96, "end": 115, "source": "audio/sound_effects/S01-SFX-05.wav"},
+    {"id": "S01-SFX-06", "place": "distant", "bass": true, "bus": "sfx", "start": 115, "end": 130, "source": "audio/sound_effects/S01-SFX-06.wav"},
     {"id": "S01-SFX-07", "bus": "sfx", "start": 130, "end": 138, "source": "audio/sound_effects/S01-SFX-07.wav"},
-    {"id": "S01-SFX-08", "bus": "sfx", "start": 138, "end": 145, "source": "audio/sound_effects/S01-SFX-08.wav"},
-    {"id": "S01-MUS-01", "bus": "music", "start": 0, "end": 45, "source": "audio/music/S01-MUS-01.wav"},
+    {"id": "S01-SFX-08", "gain_db": -4, "bus": "sfx", "start": 138, "end": 145, "source": "audio/sound_effects/S01-SFX-08.wav"},
+    {"id": "S01-MUS-01", "bass": true, "bus": "music", "start": 0, "end": 45, "source": "audio/music/S01-MUS-01.wav"},
     {"id": "S01-MUS-02", "bus": "music", "start": 45, "end": 115, "source": "audio/music/S01-MUS-02.wav"},
-    {"id": "S01-MUS-03", "bus": "music", "start": 115, "end": 145, "source": "audio/music/S01-MUS-03.wav"},
-    {"id": "S01-MUS-04", "bus": "music", "start": 145, "end": 150, "source": "audio/music/S01-MUS-04.wav"}
+    {"id": "S01-MUS-03", "bass": true, "bus": "music", "start": 115, "end": 145, "source": "audio/music/S01-MUS-03.wav"},
+    {"id": "S01-MUS-04", "place": "around", "bass": true, "bus": "music", "start": 145, "end": 150, "source": "audio/music/S01-MUS-04.wav"}
   ]
 }

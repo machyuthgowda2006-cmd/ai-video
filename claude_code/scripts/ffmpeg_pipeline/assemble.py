@@ -140,8 +140,11 @@ def duck_expression(speech, duck_db, ramp):
     return f"pow(10,{duck_db / 20:.6f}*{depth})"
 
 
-def mix_audio(timeline, sources, work):
-    """Mix every cue to a loudness-normalised WAV. Returns the path and what was measured."""
+def mix_cues(timeline, sources, out, place=lambda cue: ""):
+    """Mix every cue at its level, ducked under speech. Returns False when there is no sound.
+
+    place(cue) may add filters that turn the cue's stereo sound into another channel layout.
+    """
     mix, seconds = timeline["mix"], timeline["seconds"]
     inputs, graph, speech = [], [], []
     buses = {bus: [] for bus in BUSES}
@@ -163,14 +166,11 @@ def mix_audio(timeline, sources, work):
         graph.append(
             f"[{index}:a]aresample={SAMPLE_RATE},aformat=sample_fmts=fltp:channel_layouts=stereo,"
             f"atrim=0:{used:.4f},afade=t=in:d={fade:.4f},afade=t=out:st={used - fade:.4f}:d={fade:.4f},"
-            f"volume={gain:.3f}dB,adelay={round(cue['start'] * 1000)}:all=1[{label}]")
+            f"volume={gain:.3f}dB{place(cue)},adelay={round(cue['start'] * 1000)}:all=1[{label}]")
         buses[cue["bus"]].append(f"[{label}]")
 
-    raw, final = work / "mix_raw.wav", work / "mix.wav"
     if not inputs:
-        ffmpeg("-f", "lavfi", "-i", f"anullsrc=r={SAMPLE_RATE}:cl=stereo", "-t", seconds, final)
-        return final, {"silent": True}
-
+        return False
     duck = duck_expression(speech, mix["duck_db"], mix["duck_ramp"])
     used_buses = [bus for bus in BUSES if buses[bus]]
     for bus in used_buses:
@@ -178,7 +178,16 @@ def mix_audio(timeline, sources, work):
         graph.append(f"{''.join(buses[bus])}amix=inputs={len(buses[bus])}:normalize=0{effect}[{bus}]")
     graph.append("".join(f"[{bus}]" for bus in used_buses) +
                  f"amix=inputs={len(used_buses)}:normalize=0,apad=whole_dur={seconds},atrim=0:{seconds}[out]")
-    ffmpeg(*inputs, "-filter_complex", ";".join(graph), "-map", "[out]", "-c:a", "pcm_f32le", raw)
+    ffmpeg(*inputs, "-filter_complex", ";".join(graph), "-map", "[out]", "-c:a", "pcm_f32le", out)
+    return True
+
+
+def mix_audio(timeline, sources, work):
+    """Mix every cue to a loudness-normalised WAV. Returns the path and what was measured."""
+    mix, raw, final = timeline["mix"], work / "mix_raw.wav", work / "mix.wav"
+    if not mix_cues(timeline, sources, raw):
+        ffmpeg("-f", "lavfi", "-i", f"anullsrc=r={SAMPLE_RATE}:cl=stereo", "-t", timeline["seconds"], final)
+        return final, {"silent": True}
 
     # Limiting lowers loudness a little, so the gain is corrected from what the first pass achieved.
     target, ceiling = mix["target_lufs"], 10 ** (mix["limiter_dbtp"] / 20)

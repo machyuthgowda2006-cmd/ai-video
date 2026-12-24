@@ -35,6 +35,7 @@ Antigravity: shot list + prompts + approved references
 | 6. Music | ACE-Step 1.5 | Planned |
 | 7. Sound effects | FFmpeg synthesis, then Stable Audio 3 if its licence allows | Planned |
 | 8. Assemble | `claude_code/scripts/ffmpeg_pipeline/assemble.py` | Tested |
+| 8b. Surround | `claude_code/scripts/ffmpeg_pipeline/surround.py` | Tested by measurement, not by ear |
 | 9. Technical QC | `tools/verification/qc.py` | Tested |
 
 Model choices and licences are in `model_comparison.md`.
@@ -54,6 +55,12 @@ Model choices and licences are in `model_comparison.md`.
 6. **One GPU job at a time.** 8 GB of VRAM does not hold two of these models.
 7. **Models and environments live in `C:\AI`**, outside OneDrive and Git.
 8. **The pipeline and QC use only Python's standard library and FFmpeg.** Nothing extra to install.
+9. **Surround is an open 7.1.4 mix, not Dolby Atmos.** FFmpeg cannot encode Atmos, and DaVinci Resolve exports it
+   only from the paid Studio version. `surround.py` writes a 7.1.4 WAV, an Eclipsa Audio (IAMF) MP4, a Dolby Digital
+   Plus 5.1 MP4 and a headphone MP4. The WAV can go into an Atmos encoder later.
+10. **Surround is mixed to -18 LUFS, not -14.** At -14 the stereo fold-down of twelve channels peaked above 0 dB, and
+    limiting it squashed the scene (peak -7.9 dB) without curing that. If peaks are too high the mix is turned down.
+11. **A cue's position lives in the timeline**: `place`, optional `place_to` with `arrive` seconds, and `bass`.
 
 ## Delivery format
 
@@ -74,6 +81,12 @@ Add `--allow-missing --quality draft` to the first command for an animatic with 
 animatic, also add `--stills C:/AI/stills/clip_input`. Its quality check then reports the stills as a frozen picture,
 which is expected.
 
+For the surround and headphone versions of a finished scene:
+
+```powershell
+python claude_code/scripts/ffmpeg_pipeline/surround.py editing/timelines/scene_01.json --video editing/exports/scene_01.mp4 --out-dir editing/exports
+```
+
 Tests:
 
 ```powershell
@@ -86,6 +99,8 @@ python -m unittest discover -s tools/verification
 
 ## Known limits
 
+- The Eclipsa file was checked by reading it back with FFmpeg. It has not been uploaded to YouTube or played on a TV.
+- Headphone height is weak, because it uses a simple head model and no measured ear data.
 - QC measures the file. It cannot tell whether Kaelen looks like Kaelen; that stays a human review.
 - Shots are joined with straight cuts. Dissolves are not built, because Scene 1 does not list any.
 - A shot made of several generated clips needs one timeline entry per clip.
