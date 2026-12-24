@@ -31,3 +31,6 @@
 - **[Creative chat]** Wrote `preproduction/directors_report.md`. Prepared new prompts for SH01-B and SH04-D. Animation waits for the look decision.
 - **[Executive Producer]** Decided that the film stays photorealistic, not anime.
 - **[Creative chat]** With the owner's approval, added a list of character and Reliquary changes by scene to `continuity_rules.md`. Four points the script leaves open wait for the owner.
+- **[Creative chat]** First clip checked: `S01-SH05-B` take 1 passed and is ready for lip-sync.
+- **[Creative chat]** Made a first version of all 12 Scene 1 sound and music cues with `audio/scene_01_synth.py`. Levels measured; nobody has approved it by ear yet.
+- **[Creative chat]** Added the tracker files the Executive Producer asked for, and a draft Scene 2 angle plan.

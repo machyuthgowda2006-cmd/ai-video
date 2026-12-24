@@ -1,8 +1,10 @@
 # PROJECT STATUS
 
 **Last Updated:** 2026-12-24  
-**Current Phase:** Phase 0 — Studio Initialization & Source Onboarding  
+**Current Phase:** Phase 2 — Milestone 1, Scene 1 prototype  
 **Active Milestone:** Milestone 1 — Scene 1 Prototype (*The Ashfall Observatory*)
+
+**Live tasks:** `TASK_TRACKER.md`. **Resume from:** `PROJECT_STATE.md`.
 
 ## Department Status
 - **2026-12-24:** Antigravity's creative half moves to a new Claude chat, which starts from `MASTER_PROMPT.md`. Notes addressed to Antigravity now apply to that chat.
@@ -16,7 +18,9 @@
 | Whole film | about 360 clips | 0 | 0 | 0:00 of 30:00 |
 
 ## Waiting for the Executive Producer
-- Which job uses the graphics card first: the Scene 1 clips or the separate Blender render.
+- When the other 32 Scene 1 clips may use the graphics card, now that the first test clip has passed.
+- Downloads of a free voice model and a free song model; where a song belongs, since the script has none.
+- The Scene 2 angle plan (`preproduction/shot_lists/scene_02_angles.md`) and the look of the Ash-Scouts.
 
 ## Active Blockers
 None.

@@ -1,0 +1,13 @@
+# TEST REPORT
+
+Only tests that were really run. "By eye" means still frames were inspected.
+
+| Date | What | Test | Result |
+| :--- | :--- | :--- | :--- |
+| 2026-12-24 | First `S01-SH05` clip | `qc.py`, by eye | Technical pass, **rejected** by eye |
+| 2026-12-24 | `S01-SH05-B_t1.mp4` | `qc.py` (size, rate, 121 frames, not black or frozen) | Pass |
+| 2026-12-24 | `S01-SH05-B_t1.mp4` | By eye: face, hair, mouth, edges | Pass, ready for lip-sync. Lips barely move |
+| 2026-12-24 | 12 sound and music files | Length against the timeline | Pass, all exact |
+| 2026-12-24 | Scene 1 mix without voices | Loudness and true peak | -14.1 LUFS, -1.5 dBTP |
+| 2026-12-24 | Scene 1 mix without voices | Listening | **Not done.** Claude cannot hear it |
+| 2026-12-24 | Continuity list | 33 quotes against the script | Pass |
