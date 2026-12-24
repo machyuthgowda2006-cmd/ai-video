@@ -56,7 +56,7 @@
     {"id": "S01-SFX-01", "place": "around", "bass": true, "bus": "sfx", "start": 0, "end": 16, "source": "audio/sound_effects/S01-SFX-01.wav"},
     {"id": "S01-SFX-02", "bus": "sfx", "start": 16, "end": 30, "source": "audio/sound_effects/S01-SFX-02.wav"},
     {"id": "S01-SFX-03", "bus": "sfx", "start": 30, "end": 45, "source": "audio/sound_effects/S01-SFX-03.wav"},
-    {"id": "S01-SFX-04", "place": "overhead", "place_to": "front", "arrive": 3, "bus": "sfx", "start": 45, "end": 58, "source": "audio/sound_effects/S01-SFX-04.wav"},
+    {"id": "S01-SFX-04", "place": "above_behind", "place_to": "front", "leave": 1.9, "arrive": 3, "bus": "sfx", "start": 45, "end": 58, "source": "audio/sound_effects/S01-SFX-04.wav"},
     {"id": "S01-SFX-05", "place": "wide", "bus": "sfx", "start": 96, "end": 115, "source": "audio/sound_effects/S01-SFX-05.wav"},
     {"id": "S01-SFX-06", "place": "distant", "bass": true, "bus": "sfx", "start": 115, "end": 130, "source": "audio/sound_effects/S01-SFX-06.wav"},
     {"id": "S01-SFX-07", "bus": "sfx", "start": 130, "end": 138, "source": "audio/sound_effects/S01-SFX-07.wav"},

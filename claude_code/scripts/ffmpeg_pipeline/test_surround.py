@@ -31,7 +31,7 @@ class SurroundTest(unittest.TestCase):
             {"id": "A", "seconds": 6}], "audio": [
             {"id": "D-1", "bus": "dialogue", "start": 0, "end": 6, "source": "speech.wav"},
             {"id": "S-1", "bus": "sfx", "start": 0, "end": 6, "source": "bird.wav",
-             "place": "overhead", "place_to": "front", "arrive": 3},
+             "place": "above_behind", "place_to": "front", "leave": 2, "arrive": 3},
             {"id": "S-2", "bus": "sfx", "start": 0, "end": 6, "source": "rumble.wav", "bass": True}]}
         path = cls.dir / "t.json"
         path.write_text(json.dumps(timeline), encoding="utf-8")
@@ -56,8 +56,8 @@ class SurroundTest(unittest.TestCase):
 
     def test_sound_moves_from_overhead_to_the_front(self):
         top, front = NAMES.index("TFL"), NAMES.index("FL")
-        self.assertGreater(self.level(self.wav, 2000, top, seconds=0.5),
-                           self.level(self.wav, 2000, front, seconds=0.5) + 5)
+        self.assertGreater(self.level(self.wav, 2000, top, start=1.3, seconds=0.5),
+                           self.level(self.wav, 2000, front, start=1.3, seconds=0.5) + 20)
         self.assertGreater(self.level(self.wav, 2000, front, start=4, seconds=1),
                            self.level(self.wav, 2000, top, start=4, seconds=1) + 20)
 

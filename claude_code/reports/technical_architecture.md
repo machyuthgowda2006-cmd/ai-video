@@ -60,7 +60,7 @@ Model choices and licences are in `model_comparison.md`.
    Plus 5.1 MP4 and a headphone MP4. The WAV can go into an Atmos encoder later.
 10. **Surround is mixed to -18 LUFS, not -14.** At -14 the stereo fold-down of twelve channels peaked above 0 dB, and
     limiting it squashed the scene (peak -7.9 dB) without curing that. If peaks are too high the mix is turned down.
-11. **A cue's position lives in the timeline**: `place`, optional `place_to` with `arrive` seconds, and `bass`.
+11. **A cue's position lives in the timeline**: `place`, optional `place_to` with `leave` and `arrive` seconds, and `bass`.
 
 ## Delivery format
 

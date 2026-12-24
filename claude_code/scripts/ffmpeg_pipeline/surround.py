@@ -9,7 +9,8 @@ Writes four files named after the video:
   <name>_headphones.mp4  the 7.1.4 sound around the listener on any headphones; height is weak
 
 None of these is Dolby Atmos. Atmos needs a licensed encoder; the WAV is the input for one.
-A cue's "place" names one of PLACES. "place_to" and "arrive" move it there in that many seconds.
+A cue's "place" names one of PLACES. "place_to" moves it: it sets off "leave" seconds into the cue
+(default 0) and is there at "arrive" seconds.
 """
 import argparse
 import array
@@ -32,7 +33,8 @@ PLACES = {
     "wide": {"F": 0.85, "S": 0.4, "B": 0.25, "TF": 0.2},
     "around": {"F": 0.5, "S": 0.5, "B": 0.5, "TF": 0.4, "TB": 0.4},
     "overhead": {"F": 0.25, "TF": 0.8, "TB": 0.6},
-    "distant": {"F": 0.6, "S": 0.35, "B": 0.5, "TF": 0.3, "TB": 0.45},
+    "above_behind": {"B": 0.3, "TF": 0.45, "TB": 0.8},
+    "distant": {"F": 1.0, "S": 0.15, "B": 0.15, "TF": 0.1, "TB": 0.12},  # ahead, with a little echo
 }
 DEFAULT_PLACE = {"dialogue": "centre", "sfx": "front", "music": "wide"}
 LFE_LEVEL, LFE_HZ = 0.5, 120
@@ -67,7 +69,8 @@ def place_filter(cue):
     bass = cue.get("bass", False)
     start = cue.get("place", DEFAULT_PLACE[cue["bus"]])
     if "place_to" in cue:
-        name, share = cue["id"].replace("-", ""), f"min(t/{cue['arrive']},1)*PI/2"
+        leave = cue.get("leave", 0)
+        name, share = cue["id"].replace("-", ""), f"clip((t-{leave})/{cue['arrive'] - leave},0,1)*PI/2"
         spread = (f"asplit[{name}a][{name}b];"
                   f"[{name}a]{pan(start, bass)},volume='cos({share})':eval=frame[{name}c];"
                   f"[{name}b]{pan(cue['place_to'], bass)},volume='sin({share})':eval=frame[{name}d];"
