@@ -42,7 +42,7 @@ SH05-B wide seed 3 (modern windows). SH06-A `v2` seed 1 (real bird legs).
 
 ## Storyboard, 2026-12-24: approved by the Executive Producer
 
-SH01-B and SH04-D will be redone before animation. A later brief asks for an anime look; that choice is open.
+SH01-B and SH04-D will be redone before animation. The look stays photorealistic.
 
 Pages: `stills/storyboard/storyboard_page_1.png` to `_3.png`. Stills: `stills/board/S01-<ANGLE>_<version>.png`, all
 1280x544. The `.json` beside each still holds the prompt it was made with; that can be older than the prompts file.

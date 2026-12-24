@@ -12,11 +12,10 @@
 ## Production Count
 | | Planned | Stills approved | Clips approved | Minutes finished |
 | :--- | :--- | :--- | :--- | :--- |
-| Scene 1 | 35 clips and a title card (`preproduction/shot_lists/scene_01_angles.md`) | 35 (look under review) | 0 | 0:00 of 2:30 |
+| Scene 1 | 35 clips and a title card (`preproduction/shot_lists/scene_01_angles.md`) | 35 | 0 | 0:00 of 2:30 |
 | Whole film | about 360 clips | 0 | 0 | 0:00 of 30:00 |
 
 ## Waiting for the Executive Producer
-- **Look of the film:** photorealistic, as approved in the storyboard, or anime, as in the new director's brief. See `preproduction/directors_report.md`.
 - Which job uses the graphics card first: the Scene 1 clips or the separate Blender render.
 
 ## Active Blockers

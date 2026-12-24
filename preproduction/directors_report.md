@@ -2,15 +2,12 @@
 
 **2026-12-24.** Answers section 17 of the Executive Producer's new director's brief. Nothing was generated for it.
 
-## Decisions needed first
+## Decisions
 
 | Question | Today's rule | New brief | Status |
 | :--- | :--- | :--- | :--- |
-| Look | `visual_style_guide.md`: photorealistic live action, "never cartoon, anime, or plastic CGI" | Premium Japanese theatrical anime | **Waiting for the Executive Producer** |
+| Look | `visual_style_guide.md`: photorealistic live action, "never cartoon, anime, or plastic CGI" | Premium Japanese theatrical anime | **Decided 2026-12-24: photorealistic.** The brief's camera, light, editing and review rules still apply |
 | Blender | `PROJECT_RULES.md`, `MASTER_PROMPT.md`: not used | "When working with Blender..." | Not used until the rule is changed. This film has no Blender files |
-
-If the look becomes anime, the story, angle plan, timing, framing and prompt method stay. All 35 stills and the style
-rules must be redone, and faces must be tested against the six photorealistic reference images.
 
 ## 1. Structure
 
