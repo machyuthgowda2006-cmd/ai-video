@@ -1,6 +1,6 @@
 # SCENE 1 ANGLE PLAN: THE ASHFALL OBSERVATORY
 
-**Status:** Proposed. Waiting for Executive Producer approval.
+**Status:** Approved by the Executive Producer, 2026-12-24.
 **Why:** One generated clip lasts 5.04 s, but Scene 1 shots last 5 to 26 s. Each shot is split into angles, then
 joined into one file named after the shot. Shot lengths still match `editing/timelines/scene_01.json`.
 

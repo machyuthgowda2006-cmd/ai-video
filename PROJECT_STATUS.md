@@ -16,7 +16,6 @@
 | Whole film | about 360 clips | 0 | 0 | 0:00 of 30:00 |
 
 ## Waiting for the Executive Producer
-- Approval of the Scene 1 angle plan.
 - Nyx-7's talons: dark metal (reference image) or brass (script).
 
 ## Active Blockers
