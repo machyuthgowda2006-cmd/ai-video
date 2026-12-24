@@ -51,6 +51,7 @@ SH05-B wide seed 3 (modern windows). SH06-A `v2` seed 1 (real bird legs).
    the widescreen crop, even with "empty space above the head" in the prompt. At 544, all 8 kept the whole head.
 2. Before animating, add an 80-pixel mirrored band above and below to reach 1280x704. The final crop removes 84.
    The padding makes the right size. Tested in SH05-B: it never shows.
+   If the sun or another bright object is near the edge, use plain sky instead: mirroring made a second sun in SH01-B.
 3. Give the chosen observatory still as an extra reference. The background then matches the set.
 4. "Skylight" gives modern windows. Write "moonlight".
 5. Name mechanical joints for Nyx-7, or its legs become real bird legs.
