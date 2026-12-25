@@ -9,8 +9,10 @@
 
 | Cue ID | Timecode | Shot ID | Speaker | Delivery / Processing | Exact Line |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **S01-DLG-01** | `00:32 – 00:40` | `S01-SH03` | Kaelen Voss | V.O., hushed, dry, intimate close-mic | `"Every kingdom thinks the sky belongs to its kings. Until the sky closes."` |
-| **S01-DLG-02** | `01:00 – 01:07` | `S01-SH05` | Kaelen Voss | On-screen (lip-sync), dry, guarded | `"You're three days late, bird. And you smell like furnace ash."` |
+| **S01-DLG-01-A** | `00:32 – 00:39` | `S01-SH03-A`, `-B` | Kaelen Voss | V.O., hushed, dry, intimate close-mic | `"Every kingdom thinks the sky belongs to its kings."` |
+| **S01-DLG-01-B** | `00:41 – 00:45` | `S01-SH03-C`, on his face | Kaelen Voss | V.O., hushed, dry, intimate close-mic | `"Until the sky closes."` |
+| **S01-DLG-02-A** | `01:00 – 01:04.75` | `S01-SH05-B` | Kaelen Voss | On-screen (lip-sync), dry, guarded | `"You're three days late, bird."` |
+| **S01-DLG-02-B** | `01:05.25 – 01:09` | `S01-SH05-C` | Kaelen Voss | On-screen (lip-sync), dry, guarded | `"And you smell like furnace ash."` |
 | **S01-DLG-03** | `01:13 – 01:33` | `S01-SH06` | Vaelith (via Nyx-7) | Bandpass-filtered metallic speaker, subtle static crackle, slight gear whir | `"The Cinder King has crossed the Salt Ridge. If the meridian aligns before you reach the Glass Sanctum, the Reliquary wakes. Bring the gauntlet. Trust no shadow."` |
 | **S01-DLG-04** | `02:20 – 02:23` | `S01-SH10` | Kaelen Voss | On-screen (lip-sync), urgent | `"We leave now."` |
 
