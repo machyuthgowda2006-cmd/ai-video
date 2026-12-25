@@ -49,8 +49,10 @@
     {"id": "S01-SH11", "seconds": 5, "title": "THE HOLLOW CROWN OF ASHENVALE"}
   ],
   "audio": [
-    {"id": "S01-DLG-01", "voice": "kaelen", "style": "hushed, dry, intimate", "bus": "dialogue", "start": 32, "end": 40, "source": "audio/dialogue/S01-DLG-01.wav", "text": "Every kingdom thinks the sky belongs to its kings. Until the sky closes."},
-    {"id": "S01-DLG-02", "voice": "kaelen", "style": "dry, guarded", "bus": "dialogue", "start": 60, "end": 67, "source": "audio/dialogue/S01-DLG-02.wav", "text": "You're three days late, bird. And you smell like furnace ash."},
+    {"id": "S01-DLG-01-A", "voice": "kaelen", "style": "hushed, dry, intimate", "bus": "dialogue", "start": 32, "end": 39, "source": "audio/dialogue/S01-DLG-01-A.wav", "text": "Every kingdom thinks the sky belongs to its kings."},
+    {"id": "S01-DLG-01-B", "voice": "kaelen", "style": "hushed, dry, intimate", "bus": "dialogue", "start": 41, "end": 45, "source": "audio/dialogue/S01-DLG-01-B.wav", "text": "Until the sky closes."},
+    {"id": "S01-DLG-02-A", "voice": "kaelen", "style": "dry, guarded", "bus": "dialogue", "start": 60, "end": 64.75, "source": "audio/dialogue/S01-DLG-02-A.wav", "text": "You're three days late, bird."},
+    {"id": "S01-DLG-02-B", "voice": "kaelen", "style": "dry, guarded", "bus": "dialogue", "start": 65.25, "end": 69, "source": "audio/dialogue/S01-DLG-02-B.wav", "text": "And you smell like furnace ash."},
     {"id": "S01-DLG-03", "voice": "vaelith", "style": "calm, urgent underneath", "effect": "nyx_speaker", "bus": "dialogue", "start": 73, "end": 93, "source": "audio/dialogue/S01-DLG-03.wav", "text": "The Cinder King has crossed the Salt Ridge. If the meridian aligns before you reach the Glass Sanctum, the Reliquary wakes. Bring the gauntlet. Trust no shadow."},
     {"id": "S01-DLG-04", "voice": "kaelen", "style": "urgent, controlled", "bus": "dialogue", "start": 140, "end": 143, "source": "audio/dialogue/S01-DLG-04.wav", "text": "We leave now."},
     {"id": "S01-SFX-01", "place": "around", "bass": true, "bus": "sfx", "start": 0, "end": 16, "source": "audio/sound_effects/S01-SFX-01.wav"},

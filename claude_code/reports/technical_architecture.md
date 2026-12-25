@@ -44,7 +44,7 @@ Model choices and licences are in `model_comparison.md`.
 
 1. **One timeline file per scene drives assembly.** `editing/timelines/scene_NN.json` holds shot lengths,
    cue times, mix levels and subtitle text. Changing the edit means changing that file, not the code.
-2. **Files are named by ID, one clip per angle.** `S01-SH05-B.mp4`, `S01-DLG-02.wav`. The assembler finds them by name, so
+2. **Files are named by ID, one clip per angle.** `S01-SH05-B.mp4`, `S01-DLG-02-A.wav`. The assembler finds them by name, so
    approving a shot means placing it in `video_generation/approved/`.
 3. **Shots are encoded once.** Each is conformed at delivery quality, then joined without re-encoding.
 4. **Problems stop the build.** A missing file, short clip or speech longer than its slot is an error.
