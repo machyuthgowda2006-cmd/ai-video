@@ -154,7 +154,7 @@ class SceneOneTimelineTest(unittest.TestCase):
         script = plain((REPO / "source/movie_script/the_hollow_crown_of_ashenvale_30min_script.md")
                        .read_text(encoding="utf-8"))
         lines = [cue["text"] for cue in self.timeline["audio"] if cue["bus"] == "dialogue"]
-        self.assertEqual(len(lines), 4)
+        self.assertEqual(len(lines), 6)
         for line in lines:
             self.assertIn(plain(line), script)
 
