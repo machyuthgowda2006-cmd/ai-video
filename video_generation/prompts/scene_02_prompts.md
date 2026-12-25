@@ -38,6 +38,10 @@ Then test the two riskiest movements as clips, `SH07-A` (running) and `SH07-D` (
 
 > The gauntlet from image 1, exactly as shown: engraved golden-brass plates over a brown leather glove, large faceted glowing amber crystals on the forearm and knuckles, and jointed brass finger armour. It is worn on a man's left hand, with a navy-blue leather sleeve above it.
 
+### NYX-CLIP (added to the clip prompt of every shot that shows Nyx-7)
+
+> This is a clockwork machine shaped like a bird, not a living animal. Its head is rigid dark gunmetal plates riveted together, its beak is dark gunmetal, and its eye is one round glass lens that glows bright violet the whole time. Every part keeps its metal shape. The head stays seen from the side.
+
 ### NYX-7 (references: `nyx_head.png`, `nyx_body.png`)
 
 > The mechanical raven from image 1 and image 2, exactly as shown: layered black-iron metal feathers, a curved dark gunmetal beak, a round glowing violet lens eye in a brass ring, an exposed brass ribcage full of gears with faint violet light inside, brass wing joints, and dark-metal legs and talons. It is the size of a real raven.

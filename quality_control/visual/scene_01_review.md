@@ -33,6 +33,17 @@ barely move, so it needs lip-sync. The picture gets slightly sharper and higher 
 
 **Lesson:** a mechanical head may move only a little within a clip, like Kaelen's. Use a new still for a new angle.
 
+## Clip: `clips/S01-SH06-A_t2.mp4`: rejected, 2026-12-25
+
+| Point | Verdict |
+| :--- | :--- |
+| Movement | **Pass.** 23 % of the detail moves; head and body move |
+| Head in the picture | **Pass** for all 4.4 s |
+| Design | **Fail** from about 0.4 s. The plates become soft feathers, the beak turns yellow, the violet lens goes dark |
+
+**Cause, as far as we can tell:** the clip prompt said only "raven" and "feathers", so the model drew a living bird.
+The next take uses the new `NYX-CLIP` text. If take 3 also fails, stop and tilt the head by layers in 2D instead.
+
 ## Test stills, 2026-12-24
 
 | Subject | Pick | Matches | Still wrong |
