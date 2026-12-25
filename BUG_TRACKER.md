@@ -17,3 +17,4 @@
 | `B-13` | Preview showed old SH04-D and SH06-A pictures | `clip_input` was not refreshed after approval | Both replaced; old ones kept in `clip_input/old` | Fixed in preview v3 |
 | `B-14` | Movement prompts would give frozen acting | "Head still", "nothing else changes" | 12 prompts and `HOLD` rewritten | Not tested |
 | `B-15` | Crown seal differs between SH04-D and SH07-A | No shared reference | Redo SH07-A | Open |
+| `B-16` | A person walks into the empty sky in SH01-A take 1 | `HOLD` named a face and clothes in every clip (likely) | Split into `PERSON-CLIP` and `EMPTY-CLIP` | Fixed in the prompts; not tested |

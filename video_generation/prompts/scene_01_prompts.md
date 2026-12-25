@@ -16,6 +16,8 @@ Still prompts here were rewritten for the storyboard batch on 2026-12-24.
 7. Add the set still `S01-SH01-D_2.png` as the last reference when the observatory is visible.
 8. Do not mention hair moving. A loose strand became a white streak in the first clip.
 
+9. Never mention a face, clothes or a person in the clip prompt of an empty shot. A figure walked into the sky in SH01-A.
+
 ## How a prompt is built
 
 **Still prompt** = the identity block for whoever is in frame + the angle's still text + `LOOK` (or `OUTDOOR`).
@@ -31,7 +33,15 @@ Still prompts here were rewritten for the storyboard batch on 2026-12-24.
 
 ### HOLD
 
-> The camera is steady. Fine gray ash drifts down. Realistic texture and natural movement with weight. Face, clothes, objects and place keep their shape.
+> The camera is steady. Fine gray ash drifts down. Realistic texture and natural movement with weight. Everything keeps its shape.
+
+### PERSON-CLIP (added to HOLD only when Kaelen's face or body is in the picture)
+
+> His face and clothes keep their shape.
+
+### EMPTY-CLIP (added to HOLD only when nobody is in the picture)
+
+> Only the scenery moves.
 
 ### KAELEN (references: `kaelen_face.png`, `kaelen_upper.png`)
 

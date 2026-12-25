@@ -28,7 +28,15 @@ Then test the two riskiest movements as clips, `SH07-A` (running) and `SH07-D` (
 
 ### HOLD
 
-> Thin fog drifts slowly. Realistic texture and natural movement with weight. Face, clothes, objects and place keep their shape.
+> Thin fog drifts slowly. Realistic texture and natural movement with weight. Everything keeps its shape.
+
+### PERSON-CLIP (added to HOLD only when Kaelen's face or body is in the picture)
+
+> His face and clothes keep their shape.
+
+### EMPTY-CLIP (added to HOLD only when nobody is in the picture)
+
+> Only the scenery moves.
 
 ### KAELEN (references: `kaelen_face.png`, `kaelen_upper.png`)
 

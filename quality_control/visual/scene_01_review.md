@@ -56,6 +56,17 @@ The next take uses the new `NYX-CLIP` text. If take 3 also fails, stop and tilt 
 
 Take 2 asks for two steps, arms at his sides, and wind until the end.
 
+## Clip: `clips/S01-SH01-A_t1.mp4`: rejected, 2026-12-25
+
+| Point | Verdict |
+| :--- | :--- |
+| Clouds and light | **Pass.** Clouds roll naturally, no flicker seen |
+| Unwanted figure | **Fail.** A dark person walks in from the right at about 3.7 s. The angle needs 4 s |
+| Moon | **Fail.** It does not slide over the sun, so the eclipse does not grow |
+
+**Likely cause:** `HOLD` said "Face, clothes ... keep their shape" in every clip, even this empty sky. It is now split.
+If the moon stays fixed in take 2, slide it in FFmpeg over the moving clouds. SH01-B was stopped after 5 minutes.
+
 ## Test stills, 2026-12-24
 
 | Subject | Pick | Matches | Still wrong |

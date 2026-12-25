@@ -19,3 +19,4 @@
 | 2026-12-25 | VoxCPM2 is the voice model | EP, as reported by the technical chat | Free, first choice in the comparison |
 | 2026-12-25 | Every character moves in every shot; it must look like video, never like a photo | EP | "Every character should move. It should look like in video, not just a photo." |
 | 2026-12-25 | The film clips get the graphics card now, before the Blender fixes | EP | Walking and acting are the biggest unknown |
+| 2026-12-25 | Blender gets the computer today, before the voice test and the film clips | EP, in the Blender chat | That film is due today |
