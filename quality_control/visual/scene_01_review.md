@@ -44,6 +44,18 @@ barely move, so it needs lip-sync. The picture gets slightly sharper and higher 
 **Cause, as far as we can tell:** the clip prompt said only "raven" and "feathers", so the model drew a living bird.
 The next take uses the new `NYX-CLIP` text. If take 3 also fails, stop and tilt the head by layers in 2D instead.
 
+## Clip: `clips/S01-SH08-A_t1.mp4`: walking works, retake advised, 2026-12-25
+
+| Point | Verdict |
+| :--- | :--- |
+| Walking | **Pass.** Legs step, arms swing, coat and satchel move with him, for about 2.5 s |
+| Costume and sides | **Pass** for about 2.5 s: gauntlet left, satchel right, strap correct |
+| Place | **Pass.** The arch and cliffs hold still |
+| Story | **Weak.** He goes about seven steps, far past the arch, and becomes small |
+| Last 2 s | **Fail.** He folds his arms in front, so the gauntlet disappears; hair and coat lose detail; he hardly moves |
+
+Take 2 asks for two steps, arms at his sides, and wind until the end.
+
 ## Test stills, 2026-12-24
 
 | Subject | Pick | Matches | Still wrong |

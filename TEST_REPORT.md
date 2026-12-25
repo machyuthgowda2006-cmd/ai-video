@@ -19,3 +19,4 @@ Only tests that were really run. "By eye" means still frames were inspected.
 | 2026-12-25 | `check_movement.py` | 4 tests: frozen, zoomed, sliding and really moving pictures | Pass |
 | 2026-12-25 | Whole Scene 1 preview and both clips | Inspection, see `quality_control/reports/inspection_2026-12-25.md` | **Fail**: 35 of 35 angles are frozen stills |
 | 2026-12-25 | SH06-A take 2 | `check_movement.py`, 20 enlarged frames of the head | **Fail**: moves well, but the head becomes a living bird's |
+| 2026-12-25 | SH08-A take 1, walking | `check_movement.py` (20 %), 28 frames by eye | Walking **passes**; the last 2 s fail. Retake advised |
