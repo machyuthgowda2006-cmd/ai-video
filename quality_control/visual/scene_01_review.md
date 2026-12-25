@@ -17,7 +17,7 @@ Checked with `qc.py` (all passed) and at 8 frames per second for the first 3 s, 
 
 The technical chat reached the same verdict independently (`claude_code/reports/video_benchmark.md`).
 
-## Clip: `clips/S01-SH05-B_t1.mp4`: passed
+## Clip: `clips/S01-SH05-B_t1.mp4`: backup only (inspection 2026-12-25: acting too small)
 
 Face, scratches, beard, braid, costume and set hold for all 5 s. The mirrored strips never enter the crop. The lips
 barely move, so it needs lip-sync. The picture gets slightly sharper and higher in contrast towards the end.

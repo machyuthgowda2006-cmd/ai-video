@@ -16,3 +16,5 @@ Only tests that were really run. "By eye" means still frames were inspected.
 | 2026-12-24 | Timeline with 35 angles | 13 assembler tests | Pass |
 | 2026-12-25 | Surround tool, commit `0fc1482` | 11 tests on a separate copy | Pass. An earlier run in the shared folder had one error while the files were being edited |
 | 2026-12-25 | Scene 1 surround files | Layout, length, loudness, share of sound per speaker group | Levels and files pass. Horn 93 % in front and wings overhead longer after `2fe8071`; not listened to |
+| 2026-12-25 | `check_movement.py` | 4 tests: frozen, zoomed, sliding and really moving pictures | Pass |
+| 2026-12-25 | Whole Scene 1 preview and both clips | Inspection, see `quality_control/reports/inspection_2026-12-25.md` | **Fail**: 35 of 35 angles are frozen stills |

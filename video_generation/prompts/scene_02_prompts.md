@@ -27,7 +27,7 @@ Then test the two riskiest movements as clips, `SH07-A` (running) and `SH07-D` (
 
 ### HOLD
 
-> Thin fog drifts slowly. Realistic texture, natural movement, nothing else changes.
+> Thin fog drifts slowly. Realistic texture and natural movement with weight. Face, clothes, objects and place keep their shape.
 
 ### KAELEN (references: `kaelen_face.png`, `kaelen_upper.png`)
 
