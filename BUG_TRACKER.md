@@ -14,6 +14,6 @@
 | `B-10` | SH09-B: no strap or satchel, brass on both arms | Kaelen was described only in words, small and out of focus; the review missed it | Redo with the mirrored reference | Open |
 | `B-11` | Nyx-7's head in SH06-A leaves the picture, spins round and becomes an ordinary bird's head | "45 degrees in one sharp move" asks for too much; little room above the head | Smaller move in the prompt; a still with more room above | Open |
 | `B-12` | Free memory fell to 0.03 GB while SH06-A was generated | Clip model and Blender together | Never run both at once | Watch |
-| `B-13` | Preview showed old SH04-D and SH06-A pictures | `clip_input` was not refreshed after approval | Both replaced; old ones kept in `clip_input/old` | Preview must be rebuilt |
+| `B-13` | Preview showed old SH04-D and SH06-A pictures | `clip_input` was not refreshed after approval | Both replaced; old ones kept in `clip_input/old` | Fixed in preview v3 |
 | `B-14` | Movement prompts would give frozen acting | "Head still", "nothing else changes" | 12 prompts and `HOLD` rewritten | Not tested |
 | `B-15` | Crown seal differs between SH04-D and SH07-A | No shared reference | Redo SH07-A | Open |

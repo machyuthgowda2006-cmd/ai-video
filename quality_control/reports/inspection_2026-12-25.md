@@ -28,7 +28,7 @@ a separate project and is not covered.
 | 3 | **High** | No voices and no moving lips: four dialogue recordings missing | Voice model downloaded or downloading, not run; lip-sync tool not installed | Open |
 | 4 | **High** | SH09-A has no orange frame, and SH04-A has no wing shadow. Both are story points | They are added with the clips | Open |
 | 5 | **High** | SH09-B shows Kaelen in the wrong costume | He was described only in words | Open, needs a new still |
-| 6 | **High** | SH04-D and SH06-A show old pictures, not the approved ones | Two prepared pictures were not refreshed after approval | **Pictures replaced.** Preview not rebuilt |
+| 6 | **High** | Preview v2 showed old pictures in SH04-D and SH06-A | Two prepared pictures were not refreshed after approval | **Fixed** in preview v3, seen by the technical chat |
 | 7 | Medium | The crown seal differs between SH04-D and SH07-A | Made separately, without a shared reference | Open |
 | 8 | Medium | Picture size is 1280x536, not 3840x1606 | Upscaling comes last | Open |
 
