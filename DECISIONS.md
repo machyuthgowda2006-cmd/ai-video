@@ -17,3 +17,5 @@
 | 2026-12-25 | The Blender shot fixes finish before the Scene 1 clips start | EP, as reported by the Blender chat | Several fixes were already under way. The long render still comes after the clips (proposed, not confirmed) |
 | 2026-12-25 | Scene 2 has 42 angles; the Ash-Scouts are dark shapes with hidden faces; Nyx-7 follows Kaelen through the door | EP | Approved with the angle plan |
 | 2026-12-25 | VoxCPM2 is the voice model | EP, as reported by the technical chat | Free, first choice in the comparison |
+| 2026-12-25 | Every character moves in every shot; it must look like video, never like a photo | EP | "Every character should move. It should look like in video, not just a photo." |
+| 2026-12-25 | The film clips get the graphics card now, before the Blender fixes | EP | Walking and acting are the biggest unknown |
